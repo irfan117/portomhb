@@ -6,11 +6,11 @@ import { organizationProfile } from "../data/elPlanEnkiData";
 
 export function Scene02TheFounder({ setCursorState, onExploreCrew }) {
   const telemetry = [
-    { label: "KETUA", value: "ENKI", icon: UserCheck },
-    { label: "OPOSISI", value: "NGGAK ADA", icon: ShieldCheck },
-    { label: "RISIKO DIGANTI", value: "0.00%", icon: Eye },
-    { label: "JUMLAH ORANG", value: "01 (SOLO)", icon: Flame },
-    { label: "JABATAN", value: "SEMUA DIVISI", icon: Cpu },
+    { label: "SUBJECT", value: "ENKI", icon: UserCheck },
+    { label: "OPPOSITION", value: "NONE", icon: ShieldCheck },
+    { label: "REPLACEMENT RISK", value: "0.00%", icon: Eye },
+    { label: "PERSONNEL COUNT", value: "01 (SOLO)", icon: Flame },
+    { label: "ROLE COVERAGE", value: "ALL 09 SECTORS", icon: Cpu },
   ];
 
   return (
@@ -105,8 +105,8 @@ export function Scene02TheFounder({ setCursorState, onExploreCrew }) {
               </div>
 
               <div className="pt-4 text-xs font-mono text-[#89847D] leading-relaxed">
-                <span className="text-[#ff3b45] font-bold">CATATAN RAPAT: </span>
-                Semua keputusan disetujui di meja ini tanpa voting ulang. Soalnya kalau debat, paling juga debat sama pikiran sendiri.
+                <span className="text-[#ff3b45] font-bold">CATATAN: </span>
+                Seluruh keputusan, alur operasi, dan pembagian peran berujung di meja ini. Sembilan nama sandi di bawahnya tetap berada di satu kendali.
               </div>
             </div>
 
@@ -119,7 +119,7 @@ export function Scene02TheFounder({ setCursorState, onExploreCrew }) {
                 type="button"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-5 sm:px-6 py-3 rounded bg-[#1B1B1B] hover:bg-[#A71920] text-[#E9DFC9] hover:text-white border border-[#A71920]/40 font-mono text-xs font-bold tracking-widest uppercase transition-all duration-200 cursor-pointer shadow-lg active:scale-95"
               >
-                <span>LIHAT 9 IDENTITAS (THE CREW) →</span>
+                <span>INSPECT THE CREW (09) →</span>
               </button>
             </div>
           </div>

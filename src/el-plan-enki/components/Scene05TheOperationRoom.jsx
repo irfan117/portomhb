@@ -43,10 +43,10 @@ export function Scene05TheOperationRoom({ setCursorState }) {
               as="h2"
               className="text-3xl sm:text-5xl lg:text-6xl epe-font-display uppercase tracking-tight text-white"
             >
-              SEMUA TERKENDALI. KATANYA.
+              UNDER CONTROL. ALLEGEDLY.
             </SplitHeading>
             <p className="text-xs sm:text-sm font-mono text-[#89847D] mt-2">
-              Model 3D bank dan kota lengkap dengan X-Ray, ruang dalam, dan log radio internal.
+              Model 3D bank dan kota dengan mode X-Ray, akses tiap ruang, dan log komunikasi antar-sektor.
             </p>
           </div>
 

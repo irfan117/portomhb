@@ -1,7 +1,7 @@
 /**
  * EL PLAN ENKI — DATA REPOSITORY
  * The one-man operation.
- * Concept: 9 fictional Money Heist personas, all played by one guy: Enki.
+ * Concept: 9 distinct Money Heist personas, all played by Enki.
  */
 
 export const organizationProfile = {
@@ -10,26 +10,26 @@ export const organizationProfile = {
   tagline: "One face. Many cringe. Zero regret.",
   founder: "Enki",
   manifestoLead:
-    "Awalnya niatnya bikin organisasi rahasia biar kelihatan keren. Ujung-ujungnya malah sadar: ngurusin satu kepala aja udah ribet, apalagi sembilan. Jadi ya sudah, semua jabatan aku pegang sendiri. Nggak ada drama grup WA.",
+    "Sembilan nama sandi, sembilan jabatan, satu orang di balik semuanya. Terlalu rapi untuk dibilang iseng, terlalu repot kalau benar-benar rekrut tim.",
   headlineFounder:
-    "Kenapa repot cari tim kalau nyalahin diri sendiri lebih cepat?",
+    "Di balik struktur sembilan orang ini, cuma ada satu meja yang dipakai.",
   founderPhilosophy:
-    "Rapat sembilan orang itu sebenarnya cuma monolog panjang dengan baju ganti-ganti. Minimal kalau semua setuju, itu karena memang cuma aku yang hadir.",
+    "Orang biasanya bentuk tim supaya bisa bagi tugas. Aku bikin sembilan peran supaya nggak perlu negosiasi sama siapa pun.",
   personnelCount: "01",
   identitiesCount: "09",
-  clearanceLevel: "LEVEL 5 (KATANYA)",
-  caseStatus: "BELUM KELAR-KELAR",
+  clearanceLevel: "LEVEL 5 // SOLE ACCESS",
+  caseStatus: "UNRESOLVED",
   photos: {
     founder: "/el-plan-enki/personnel/founder.jpg",
     daliCover: "/el-plan-enki/personnel/dali_cover.jpg",
     finalFrame: "/el-plan-enki/personnel/final.jpg",
   },
   stats: [
-    { label: "Jumlah Orang", value: "01" },
-    { label: "Jumlah Jabatan", value: "09" },
-    { label: "Drama Internal", value: "0%" },
-    { label: "Gengsi", value: "Ketinggian" },
-    { label: "Status Pengganti", value: "Nggak Ada" },
+    { label: "Personel Aktif", value: "01" },
+    { label: "Nama Sandi", value: "09" },
+    { label: "Konflik Internal", value: "0%" },
+    { label: "Status Rekrutmen", value: "Closed" },
+    { label: "Pengganti", value: "Tidak Ada" },
   ]
 };
 
@@ -38,252 +38,252 @@ export const crewPersonnel = [
     code: "01",
     codename: "BERLIN",
     titleRole: "The Director",
-    department: "Urusan Gaya & Rapat Formal",
+    department: "Executive Command & Aesthetics",
     realIdentity: "Enki",
-    traits: ["Sok Elegan", "Perfeksionis", "Banyak Gaya", "Sadar Kamera"],
+    traits: ["Aristokrat", "Tegas", "Sadar Gaya", "Kalkulatif"],
     catchphrase:
-      "Kalau rencana berantakan, ya setidaknya tetap pakai tuksedo biar fotonya bagus.",
+      "Operasi tanpa standar cuma jadi keributan. Kalau aku memimpin, semuanya harus berjalan rapi sampai detail terakhir.",
     cinematicMotto: {
-      text: "Hasil boleh diragukan, tapi setelan jas jangan sampai kusut.",
-      context: "Catatan Berlin — Sebelum Foto"
+      text: "Hasil yang baik butuh disiplin; hasil yang diingat butuh selera.",
+      context: "Catatan Komando — Sektor Eksekutif"
     },
     status: "ACTIVE // IN COMMAND",
-    clearance: "CLEARANCE: VIP",
+    clearance: "CLEARANCE: SUPREME",
     photo: "/el-plan-enki/personnel/berlin.jpg",
     altPhoto: "/el-plan-enki/personnel/berlin_alt.jpg",
-    visualSignature: "Tuksedo hitam, dasi kupu-kupu, cincin, dan pita merah di kerah.",
-    bankSector: "LVL 03 — Ruang Direksi",
+    visualSignature: "Tuksedo hitam, dasi kupu-kupu, cincin emas, dan pita merah di kerah.",
+    bankSector: "LVL 03 — Executive Suite",
     dossier: {
       profileSummary:
-        "Versi diri yang merasa setiap ruangan adalah karpet merah. Bisa telat 15 menit cuma karena masih benerin dasi kupu-kupu.",
-      specialty: "Pidato panjang, rapat yang bisa jadi chat, dan jaga wibawa.",
-      equipment: "Tuksedo hitam, dasi kupu-kupu, dan pita merah.",
-      flaw: "Lebih fokus ke lighting ruangan daripada isi agenda.",
-      investigationNote: "Sidik jari di cangkir kopi ruang direksi ternyata sama persis dengan milik Río."
+        "Memegang kendali ruangan dengan tenang dan sedikit angkuh. Standarnya tinggi, toleransinya tipis, dan penampilannya jarang lepas dari kontrol.",
+      specialty: "Kontrol situasi, negosiasi bertekanan tinggi, dan arahan eksekutif.",
+      equipment: "Tuksedo hitam, dasi kupu-kupu sutra, dan pita merah.",
+      flaw: "Tidak mau berkompromi soal estetika, bahkan saat waktu mepet.",
+      investigationNote: "Sidik jari pada gelas di ruang direksi identik dengan berkas milik Río."
     }
   },
   {
     code: "02",
     codename: "TOKYO",
     titleRole: "The Chaos Engine",
-    department: "Improvisasi & Panik Dadakan",
+    department: "Field Action & Improvisation",
     realIdentity: "Enki",
-    traits: ["Impulsif", "Spontan", "Nggak Sabaran", "Dramatis"],
+    traits: ["Impulsif", "Berani", "Spontan", "Cepat"],
     catchphrase:
-      "Kalau semua berjalan terlalu mulus, rasanya kayak ada yang kelewat. Mending dibikin agak heboh.",
+      "Kalau semuanya terlalu tenang, berarti ada sesuatu yang belum bergerak. Kadang situasi butuh satu langkah nekat.",
     cinematicMotto: {
-      text: "Rencana di kertas itu rapi sampai ketemu mood malam hari.",
-      context: "Log Lapangan — Malam Hujan"
+      text: "Rencana di atas kertas jarang selamat setelah lampu mulai menyala.",
+      context: "Catatan Lapangan — Sektor Malam"
     },
     status: "HIGH VOLATILITY",
-    clearance: "CLEARANCE: RISKY",
+    clearance: "CLEARANCE: DANGER",
     photo: "/el-plan-enki/personnel/tokyo.jpg",
     altPhoto: "/el-plan-enki/personnel/dali_cover.jpg",
-    visualSignature: "Mantel gelap di jalanan basah berlatar lampu neon malam.",
-    bankSector: "LVL 04 — Atap & Evakuasi",
+    visualSignature: "Mantel gelap di bawah hujan malam berlatar lampu neon.",
+    bankSector: "LVL 04 — Rooftop & Extraction",
     dossier: {
       profileSummary:
-        "Muncul setiap kali rencana mulai terasa terlalu membosankan. Sumber utama kenapa rencana awal jarang bertahan lebih dari lima menit.",
-      specialty: "Bikin keputusan dadakan dan cari jalan keluar belakangan.",
-      equipment: "Mantel gelap, nekat, dan timing yang jarang pas.",
-      flaw: "Suka neken tombol dulu, baru baca tulisannya.",
-      investigationNote: "Kamera jalanan distrik neon nangkap wajah yang sama persis dengan The Professor."
+        "Bergerak cepat berdasarkan insting. Saat rencana mulai macet, Tokyo memilih ambil risiko daripada menunggu instruksi berikutnya.",
+      specialty: "Improvisasi lapangan, pergerakan cepat, dan pengalihan perhatian.",
+      equipment: "Mantel tahan hujan, radio darurat, dan respons instan.",
+      flaw: "Sering bertindak sebelum sempat menghitung ulang konsekuensinya.",
+      investigationNote: "Tangkapan kamera jalanan menunjukkan struktur wajah yang sama dengan The Professor."
     }
   },
   {
     code: "03",
     codename: "RÍO",
     titleRole: "Digital Operations",
-    department: "Teknis, Bug & Ngemil",
+    department: "Systems, Signals & Infrastructure",
     realIdentity: "Enki",
-    traits: ["Teknis", "Praktis", "Doyan Ngemil"],
+    traits: ["Teknis", "Cepat Belajar", "Analitis"],
     catchphrase:
-      "Bukan nggak mau benerin error-nya, tapi nunggu mood sama camilannya pas dulu.",
+      "Setiap sistem punya titik lemah. Tugasku bukan menebak, tapi mencari celah mana yang paling cepat dibuka.",
     cinematicMotto: {
-      text: "Di komputerku jalan kok. Masalah di server bukan urusan perasaanku.",
+      text: "Keamanan sekuat apa pun tetap bergantung pada kode yang ditulis manusia.",
       context: "Log Terminal #03"
     },
-    status: "ONLINE // SNACKING",
-    clearance: "CLEARANCE: ROOT",
+    status: "ROOT ACCESS",
+    clearance: "CLEARANCE: CYBER",
     photo: "/el-plan-enki/personnel/rio.jpg",
     altPhoto: "/el-plan-enki/personnel/professor.jpg",
-    visualSignature: "Hoodie hitam santai di meja sambil pegang camilan.",
-    bankSector: "LVL 02 — Ruang Server",
+    visualSignature: "Hoodie hitam kasual di ruang kerja teknis.",
+    bankSector: "LVL 02 — Cyber & Server Room",
     dossier: {
       profileSummary:
-        "Bagian yang ngurusin server, jaringan, Docker, FastAPI, dan Next.js — kadang sambil makan, kadang sambil bingung sendiri kenapa kodenya tadi jalan.",
-      specialty: "Bongkar-pasang sistem, baca log jam 2 pagi, dan ngabisin stok snack.",
-      equipment: "Hoodie hitam, laptop, dan sebungkus camilan.",
-      flaw: "Suka refactor kode padahal deadline tinggal bentar.",
-      investigationNote: "Bungkus camilan di dekat rak server cuma punya satu sidik jari: Enki."
+        "Menangani seluruh jalur digital, jaringan, dan kamera pengawas. Terbiasa membongkar alur Next.js, FastAPI, Laravel, dan Docker dalam kondisi tenang.",
+      specialty: "Infiltrasi jaringan, pemantauan sinyal, dan kontrol infrastruktur.",
+      equipment: "Hoodie hitam, terminal kustom, dan akses jaringan internal.",
+      flaw: "Sulit menahan diri untuk tidak merapikan sistem yang berantakan di tengah operasi.",
+      investigationNote: "Akses terminal di ruang server terdaftar atas sidik jari tunggal: Enki."
     }
   },
   {
     code: "04",
     codename: "NAIROBI",
     titleRole: "The Strategist",
-    department: "Produksi & Kontrol Kualitas",
+    department: "Production & Quality Control",
     realIdentity: "Enki",
-    traits: ["Rapi", "Teliti", "Gaspol"],
+    traits: ["Disiplin", "Teliti", "Berorientasi Hasil"],
     catchphrase:
-      "Panik itu nggak bikin kerjaan kelar. Mending beresin satu-satu, baru ngeluh belakangan.",
+      "Kekacauan cuma menurunkan ritme kerja. Selama produksi tetap rapi dan target jalan, sisanya bisa dibereskan.",
     cinematicMotto: {
-      text: "Kalau bisa rapi sekarang, kenapa harus nunggu revisi ke-4?",
-      context: "Catatan Produksi — Lantai 02"
+      text: "Uang tidak keluar dari teriakan, tapi dari mesin yang dijaga tepat waktu.",
+      context: "Protokol Produksi — Sektor 02"
     },
     status: "ON SCHEDULE",
-    clearance: "CLEARANCE: QA",
+    clearance: "CLEARANCE: CRITICAL",
     photo: "/el-plan-enki/personnel/nairobi.jpg",
     altPhoto: "/el-plan-enki/personnel/founder.jpg",
-    visualSignature: "Jubah hitam-merah di balkon atas dengan postur siaga.",
-    bankSector: "LVL 02 — Ruang Cetak",
+    visualSignature: "Jubah hitam-merah di balkon pengawasan lantai produksi.",
+    bankSector: "LVL 02 — Printing Hall",
     dossier: {
       profileSummary:
-        "Satu-satunya bagian dari diriku yang benar-benar ngecek detail, timeline, dan daftar tugas sebelum semuanya kebablasan.",
-      specialty: "Rapihin kekacauan Tokyo dan ngecek ulang kerjaan sendiri.",
-      equipment: "Jubah komando merah-hitam dan checklist yang panjangnya nggak ngotak.",
-      flaw: "Susah tidur kalau ada satu elemen geser dua piksel.",
-      investigationNote: "Tulisan tangan di catatan produksi sama persis dengan milik Berlin."
+        "Memastikan setiap tahapan selesai sesuai jadwal dan standar mutu. Tenang menghadapi tekanan, tegas saat ada pekerjaan yang meleset.",
+      specialty: "Manajemen ritme produksi, kontrol mutu, dan eksekusi logistik.",
+      equipment: "Jubah komando merah-hitam dan log produksi presisi.",
+      flaw: "Tidak menerima hasil setengah jadi, sekecil apa pun selisihnya.",
+      investigationNote: "Tulisan tangan pada lembar kontrol mutu cocok dengan arsip milik Berlin."
     }
   },
   {
     code: "05",
     codename: "DENVER",
     titleRole: "The Noise Maker",
-    department: "Cairin Suasana & Ketawa Nggak Jelas",
+    department: "Frontline Presence & Disruption",
     realIdentity: "Enki",
-    traits: ["Ekspresif", "Santai", "Humor Receh"],
+    traits: ["Ekspresif", "Spontan", "Percaya Diri"],
     catchphrase:
-      "Kalau suasana udah kelewat tegang, biasanya tinggal tunggu aku ketawa sendiri.",
+      "Kalau situasi sudah kelewat kaku, biar aku yang masuk. Kadang satu tawa di waktu yang salah sudah cukup bikin lawan bingung.",
     cinematicMotto: {
-      text: "Situasi boleh serius, tapi muka jangan ikut stres.",
-      context: "Rekaman Audio Lobi"
+      text: "Tidak semua tekanan harus dijawab dengan muka tegang.",
+      context: "Rekaman Audio Atrium"
     },
-    status: "LOUD & PRESENT",
+    status: "ACOUSTIC DISRUPTION",
     clearance: "CLEARANCE: LEVEL 3",
     photo: "/el-plan-enki/personnel/denver.jpg",
     altPhoto: "/el-plan-enki/personnel/berlin_alt.jpg",
-    visualSignature: "Jas gelap, kerah putih kebuka, kalung rantai, dan senyum tengil.",
-    bankSector: "LVL 01 — Lobi Utama",
+    visualSignature: "Jas gelap, kerah putih terbuka, kalung rantai, dan senyum santai.",
+    bankSector: "LVL 01 — Grand Foyer",
     dossier: {
       profileSummary:
-        "Datang tanpa diminta buat ngurangin ketegangan lewat komentar nggak penting dan tawa yang nggak ada remnya.",
-      specialty: "Mencairkan suasana canggung dan bikin orang lupa tadi lagi marah.",
-      equipment: "Jas kasual kerah terbuka dan stok jokes receh.",
-      flaw: "Nggak bisa tahan ketawa pas bagian paling serius.",
-      investigationNote: "Foto kamera lobi menunjukkan struktur wajah 100% cocok dengan Helsinki."
+        "Menjaga garis depan dengan gaya lepas dan penuh percaya diri. Tahu cara mengambil alih perhatian ruangan tanpa perlu banyak teori.",
+      specialty: "Kontrol situasi lobi, intimidasi santai, dan pemecah ketegangan.",
+      equipment: "Setelan jas kasual malam dan kehadiran yang sulit diabaikan.",
+      flaw: "Mudah terpancing ketika keadaan mulai terlalu dramatis.",
+      investigationNote: "Analisis foto atrium menunjukkan kecocokan biometrik penuh dengan Helsinki."
     }
   },
   {
     code: "06",
     codename: "HELSINKI",
     titleRole: "The Enforcer",
-    department: "Jaga Pintu & Minim Bicara",
+    department: "Fortification & Perimeter Security",
     realIdentity: "Enki",
-    traits: ["Kalem", "Tegas", "Irit Kata"],
+    traits: ["Tegas", "Tenang", "Sedikit Bicara"],
     catchphrase:
-      "Nggak usah banyak jelasin. Kalau udah bilang nggak, ya nggak.",
+      "Aku tidak perlu menjelaskan dua kali. Selama pos ini dijaga, tidak ada yang lewat tanpa izin.",
     cinematicMotto: {
-      text: "Diam itu hemat tenaga.",
-      context: "Pos Gerbang Depan"
+      text: "Tugas sederhana: jaga pintu, tutup celah, tetap tenang.",
+      context: "Pos Pertahanan Depan"
     },
-    status: "ON GUARD",
-    clearance: "CLEARANCE: GATE",
+    status: "WALL ACTIVE",
+    clearance: "CLEARANCE: SECURITY",
     photo: "/el-plan-enki/personnel/helsinki.jpg",
     altPhoto: "/el-plan-enki/personnel/founder.jpg",
-    visualSignature: "Kacamata hitam, kaus hitam, tangan bersedekap di depan gedung.",
-    bankSector: "LVL 01 — Barikade Depan",
+    visualSignature: "Kacamata hitam, kaus hitam, lengan bersedekap di depan gedung.",
+    bankSector: "LVL 01 — Barricade Line",
     dossier: {
       profileSummary:
-        "Mode irit energi. Berdiri bersedekap dengan kacamata hitam sambil mikir nanti malam mau makan apa.",
-      specialty: "Jaga perimeter dan balas chat cukup dengan satu huruf.",
-      equipment: "Kacamata hitam dan muka datar.",
-      flaw: "Susah dibedain lagi serius apa lagi ngantuk.",
-      investigationNote: "Bentuk rahang dan bahu di balik kacamata sama persis dengan anggota lain."
+        "Minim kata, stabil di bawah tekanan, dan tidak pernah meninggalkan titik jaga. Kehadirannya saja sudah cukup memperjelas batas.",
+      specialty: "Pengamanan akses utama dan pertahanan perimeter.",
+      equipment: "Kacamata hitam lapangan dan postur siaga penuh.",
+      flaw: "Jarang memberi tanda sebelum memutuskan situasi harus berhenti.",
+      investigationNote: "Proporsi rahang dan bahu di balik kacamata identik dengan seluruh personel lain."
     }
   },
   {
     code: "07",
     codename: "OSLO",
     titleRole: "Silent Operations",
-    department: "Mode Hening & Tanpa Jejak",
+    department: "Reconnaissance & Clean Exit",
     realIdentity: "Enki",
-    traits: ["Pendiam", "Rapi", "Efisien"],
+    traits: ["Pendiam", "Efisien", "Waspada"],
     catchphrase:
-      "Nggak semua hal perlu dikomentarin. Kadang cukup lihat, beresin, lalu pulang.",
+      "Tidak semua pekerjaan butuh komentar. Yang penting rapi, selesai, dan tidak meninggalkan jejak.",
     cinematicMotto: {
-      text: "Kerja diam-diam, biar yang heboh bagian orang lain.",
-      context: "Arsip #07"
+      text: "Operasi paling bersih adalah yang tidak menyisakan cerita.",
+      context: "Arsip Pengawasan #07"
     },
     status: "SILENT MODE",
     clearance: "CLEARANCE: SHADOW",
     photo: "/el-plan-enki/personnel/oslo.jpg",
     altPhoto: "/el-plan-enki/personnel/berlin.jpg",
-    visualSignature: "Jubah hitam panjang dan sarung tangan putih bersih.",
-    bankSector: "LVL 04 — Pengawasan",
+    visualSignature: "Jubah hitam panjang dan sarung tangan putih tanpa residu.",
+    bankSector: "LVL 04 — Overwatch Wing",
     dossier: {
       profileSummary:
-        "Muncul tanpa bunyi, selesai tanpa heboh, pulang tanpa pamit. Versi paling efisien saat baterai sosial lagi 5%.",
-      specialty: "Kerja fokus tanpa notifikasi dan bersih tanpa ribut.",
-      equipment: "Sarung tangan putih dan jubah hitam.",
-      flaw: "Saking tenangnya, kadang nggak sadar udah ditungguin.",
-      investigationNote: "Pakai sarung tangan putih, tapi data absensi tetap atas nama Enki."
+        "Bekerja dalam senyap dan menjaga area belakang tetap bersih. Tidak pernah banyak bicara, namun selalu tepat posisi saat dibutuhkan.",
+      specialty: "Pengawasan jarak jauh dan penghapusan jejak fisik.",
+      equipment: "Sarung tangan putih bersih dan mantel hitam panjang.",
+      flaw: "Terlalu tenang sampai sering luput dari perhitungan tim sendiri.",
+      investigationNote: "Satu-satunya yang bersarung tangan putih, tetapi data identitas tetap mengarah ke Enki."
     }
   },
   {
     code: "08",
     codename: "MOSCOW",
     titleRole: "The Engineer",
-    department: "Bongkar Fondasi & Kerja Kasar",
+    department: "Excavation & Structural Work",
     realIdentity: "Enki",
-    traits: ["Praktis", "Tahan Banting", "Solutif"],
+    traits: ["Praktis", "Pekerja Keras", "Realistis"],
     catchphrase:
-      "Kalau atasnya ribet, coba cek dulu bagian bawahnya. Biasanya ada yang lupa dikencengin.",
+      "Semua masalah besar punya fondasi yang jarang diperiksa. Selesaikan bagian bawahnya dulu, baru bicara hasil.",
     cinematicMotto: {
-      text: "Tembok tebal itu cuma masalah waktu dan alat yang bener.",
-      context: "Catatan Bawah Tanah"
+      text: "Beton setebal apa pun tetap punya jalur kalau digali dengan sabar.",
+      context: "Cetak Biru Bawah Tanah"
     },
-    status: "DIGGING",
+    status: "BREACH READY",
     clearance: "CLEARANCE: FOUNDRY",
     photo: "/el-plan-enki/personnel/moscow.jpg",
     altPhoto: "/el-plan-enki/personnel/founder.jpg",
-    visualSignature: "Jaket cokelat lapangan dengan sarung tangan kerja di tangan.",
-    bankSector: "LVL 00 — Brankas & Terowongan",
+    visualSignature: "Jaket kulit cokelat dengan sarung tangan kerja di genggaman.",
+    bankSector: "LVL 00 — Vault & Tunnel",
     dossier: {
       profileSummary:
-        "Yang paling rajin ngurusin fondasi dari bawah sementara yang lain sibuk foto di lantai atas.",
-      specialty: "Ngecek struktur, gali akar masalah, dan kerja tanpa banyak teori.",
-      equipment: "Jaket lapangan cokelat dan sarung tangan kulit.",
-      flaw: "Pasti berhenti jam 4 sore buat bikin kopi.",
-      investigationNote: "Sarung tangan kerja ditemukan satu rak dengan tuksedo Berlin."
+        "Orang lapangan yang lebih percaya pada alat dan perhitungan struktur daripada pidato. Fokus membuka jalur keluar yang aman dan realistis.",
+      specialty: "Penggalian jalur bawah tanah, struktur fisik, dan mekanik brankas.",
+      equipment: "Jaket lapangan cokelat, sarung tangan kulit tebal, dan alat bor.",
+      flaw: "Cenderung skeptis terhadap rencana yang terlalu bergantung pada keberuntungan.",
+      investigationNote: "Serat sarung tangan di terowongan cocok dengan barang pribadi milik Enki."
     }
   },
   {
     code: "09",
     codename: "THE PROFESSOR",
     titleRole: "Mastermind",
-    department: "Rencana A Sampai Z",
+    department: "Grand Strategy & Contingencies",
     realIdentity: "Enki",
-    traits: ["Mikiran", "Kalkulatif", "Overthinking"],
+    traits: ["Intelektual", "Kalkulatif", "Tenang"],
     catchphrase:
-      "Kalau kelihatan nggak ngapa-ngapain, biasanya lagi mikirin skenario cadangan yang mungkin nggak pernah kepakai.",
+      "Kalau aku terlihat tidak melakukan apa-apa, biasanya orang lain sedang menjalankan bagian dari rencanaku.",
     cinematicMotto: {
-      text: "Bikin rencana itu gampang. Bagian susahnya nggak ketiduran pas ngejalanin.",
+      text: "Langkah terbaik selalu diputuskan jauh sebelum pihak lawan sadar permainan sudah dimulai.",
       context: "Buku Catatan El Plan Enki"
     },
-    status: "OVERTHINKING",
-    clearance: "CLEARANCE: ADMIN",
+    status: "IN CONTROL",
+    clearance: "CLEARANCE: ABSOLUTE",
     photo: "/el-plan-enki/personnel/professor.jpg",
     altPhoto: "/el-plan-enki/personnel/professor_alt.jpg",
-    visualSignature: "Kacamata bulat kawat dan ekspresi lagi ngitung kemungkinan.",
-    bankSector: "LVL 03 — Pusat Kontrol",
+    visualSignature: "Kacamata bulat bingkai logam dengan tatapan tenang dan terukur.",
+    bankSector: "LVL 03 — Control Center",
     dossier: {
       profileSummary:
-        "Otak di balik sembilan identitas ini. Punya banyak rencana cadangan, lengkap dengan daftar alasan kalau ternyata lupa eksekusi.",
-      specialty: "Bikin skema rumit, evaluasi panjang, dan ngobrol sama diri sendiri.",
-      equipment: "Kacamata bulat, maket bank 3D, dan catatan penuh coretan.",
-      flaw: "Sering debat cukup serius sama ide sendiri.",
-      investigationNote: "Cuma ganti kacamata, tapi tetap aja ketahuan itu Enki."
+        "Arsitek utama di balik sembilan nama sandi. Merancang alur gedung, jalur keluar, dan cadangan berlapis agar setiap variabel tetap berada dalam hitungan.",
+      specialty: "Strategi makro, pembacaan skenario, dan kontrol negosiasi.",
+      equipment: "Kacamata bulat kawat, maket bank 3D, dan buku catatan operasi.",
+      flaw: "Terlalu terbiasa mengendalikan semua detail seorang diri.",
+      investigationNote: "Hasil verifikasi biometrik di balik kacamata bulat: 100% Enki."
     }
   }
 ];
@@ -291,95 +291,95 @@ export const crewPersonnel = [
 export const investigationEvidence = {
   headline: "SEMBILAN NAMA. SATU ORANG.",
   narrativeLead:
-    "Setelah dicek ulang, sembilan tersangka dari lantai berbeda ternyata sama-sama pesan kopi pakai rekening yang sama.",
+    "Penyelidikan awalnya memburu sindikat sembilan orang. Setelah semua bukti digabungkan, setiap jejak ternyata kembali ke satu identitas yang sama.",
   narrativePunchline:
-    "Sidik jarinya sama. Gaya tulisnya sama. Jam tidurnya juga sama-sama kacau.",
-  bigRevealStamp: "SEMUANYA TERNYATA: ENKI",
+    "Sidik jari sama. Tulisan tangan sama. Tidak pernah muncul bersamaan di kamera.",
+  bigRevealStamp: "ALL MATCH: ENKI",
   finalDeduction:
-    "Tidak ada sindikat. Cuma satu orang dengan lemari baju yang agak kebanyakan dan waktu luang yang cukup fleksibel.",
+    "Sembilan berkas tersangka tidak pernah punya sembilan orang di belakangnya. Semua nama sandi mengarah ke satu subjek: Enki.",
   evidencePoints: [
     {
       id: "EV-01",
-      title: "Sidik Jari",
-      finding: "Dari atap sampai ruang brankas, sidik jari yang ketemu cuma satu.",
-      status: "100% SAMA",
+      title: "Uji Sidik Jari",
+      finding: "Dari atap hingga ruang brankas, pola sidik jari yang tercatat hanya satu.",
+      status: "100% MATCH",
       stamp: "MATCH"
     },
     {
       id: "EV-02",
-      title: "Log CCTV",
-      finding: "Nggak pernah ada dua anggota yang muncul di layar pada detik yang sama.",
-      status: "GANTIAN BAJU",
+      title: "Sinkronisasi CCTV",
+      finding: "Tidak ada dua personel yang pernah terlihat di frame yang sama pada waktu bersamaan.",
+      status: "SINGLE SUBJECT",
       stamp: "VERIFIED"
     },
     {
       id: "EV-03",
-      title: "Properti & Kacamata",
-      finding: "Beda antara The Professor, Berlin, dan Moscow ternyata cuma di aksesori.",
-      status: "ORANG YANG SAMA",
+      title: "Atribut & Kostum",
+      finding: "Perbedaan visual antar-karakter hanya terletak pada setelan, kacamata, dan properti.",
+      status: "SAME PERSON",
       stamp: "CONFIRMED"
     },
     {
       id: "EV-04",
-      title: "Rekening Tujuan",
-      finding: "Semua transaksi tetap masuk ke satu dompet yang sama: punya Enki.",
-      status: "SOLO PLAYER",
+      title: "Jejak Transaksi",
+      finding: "Seluruh aliran biaya dan akses mengarah ke satu rekening tunggal.",
+      status: "SOLO ACCOUNT",
       stamp: "EXPOSED"
     }
   ]
 };
 
 export const operationRoomLogs = [
-  { time: "02:14:09", operative: "BERLIN", sector: "LVL 03", text: "Tuksedo masih rapi. Itu poin paling penting malam ini." },
-  { time: "02:14:15", operative: "TOKYO", sector: "LVL 04", text: "Di atap agak sepi. Rasanya pengen improvisasi dikit." },
-  { time: "02:14:22", operative: "NAIROBI", sector: "LVL 02", text: "Tolong jangan improvisasi dulu, jadwal lantai dua belum beres." },
-  { time: "02:14:31", operative: "RÍO", sector: "LVL 02", text: "Sistem udah aman. Ngomong-ngomong, camilan di meja server habis." },
-  { time: "02:14:40", operative: "DENVER", sector: "LVL 01", text: "Polisi di luar kayaknya bingung kenapa potongan rambut kita semua mirip." },
-  { time: "02:14:48", operative: "HELSINKI", sector: "LVL 01", text: "Pintu aman. Kacamata masih dipakai walau agak gelap." },
-  { time: "02:14:52", operative: "OSLO", sector: "LVL 04", text: "... (cuma ngangguk)" },
-  { time: "02:14:59", operative: "MOSCOW", sector: "LVL 00", text: "Bagian bawah masih aman. Jam empat nanti aku istirahat ngopi." },
-  { time: "02:15:08", operative: "THE PROFESSOR", sector: "HQ UPLINK", text: "Tenang, semuanya masih sesuai catatan. Minimal halaman 1 sampai 3." },
-  { time: "02:15:20", operative: "ENKI", sector: "ALL SECTORS", text: "Rapat selesai. Nggak ada yang protes karena emang nggak ada orang lain." },
+  { time: "02:14:09", operative: "BERLIN", sector: "LVL 03", text: "Posisi lantai tiga terkendali. Pastikan transisi tetap rapi." },
+  { time: "02:14:15", operative: "TOKYO", sector: "LVL 04", text: "Perimeter atap terlalu sepi. Aku siap bergerak kalau sinyal berubah." },
+  { time: "02:14:22", operative: "NAIROBI", sector: "LVL 02", text: "Mesin cetak jalan sesuai jadwal. Jangan ganggu tempo di lantai dua." },
+  { time: "02:14:31", operative: "RÍO", sector: "LVL 02", text: "Akses CCTV sudah dialihkan. Semua jalur komunikasi tetap terenkripsi." },
+  { time: "02:14:40", operative: "DENVER", sector: "LVL 01", text: "Lobi aman. Polisi di luar masih sibuk menebak jumlah orang di dalam." },
+  { time: "02:14:48", operative: "HELSINKI", sector: "LVL 01", text: "Pintu utama terkunci. Tidak ada pergerakan dari barikade." },
+  { time: "02:14:52", operative: "OSLO", sector: "LVL 04", text: "... (konfirmasi senyap dari titik pengawasan)" },
+  { time: "02:14:59", operative: "MOSCOW", sector: "LVL 00", text: "Struktur bawah tanah aman. Jalur keluar siap dipakai kapan pun." },
+  { time: "02:15:08", operative: "THE PROFESSOR", sector: "HQ UPLINK", text: "Semua sektor tetap pada protokol. Tidak ada perubahan di menit terakhir." },
+  { time: "02:15:20", operative: "ENKI", sector: "ALL SECTORS", text: "Evaluasi selesai. Sembilan saluran ditutup, kembali ke satu operator." },
 ];
 
 export const manifestoQuotes = [
   {
-    category: "Catatan Pribadi",
-    quote: "Nggak ada pengkhianatan kalau emang nggak ada rekan tim. Cuma kadang lupa sendiri naruh kacamata di mana.",
-    attribution: "Enki — Notula Rapat Tunggal"
+    category: "Command",
+    quote: "Masalah terbesar dalam kerja tim biasanya bukan kurang ide, tapi terlalu banyak suara yang arahnya beda.",
+    attribution: "El Plan Enki — Catatan Pembuka"
   },
   {
-    category: "Fakta Lapangan",
-    quote: "Ada sembilan alasan buat bikin halaman ini. Kebetulan sembilan-sembilannya pakai wajah yang sama.",
-    attribution: "Enki — File No. 001"
+    category: "Identity",
+    quote: "Sembilan nama sandi dibuat bukan untuk menipu polisi, tapi untuk memberi ruang bagi karakter yang berbeda.",
+    attribution: "Enki — Archive 001"
   },
   {
-    category: "Multi-Persona",
-    quote: "Orang lain bangun reputasi pelan-pelan. Aku langsung bikin sembilan akun biar rame.",
-    attribution: "Enki — Memo Internal"
+    category: "Strategy",
+    quote: "Rencana yang bagus tetap terlihat sederhana dari luar, meskipun persiapannya memakan waktu jauh lebih lama.",
+    attribution: "The Professor — Log Operasi"
   },
   {
-    category: "Kepercayaan Diri",
-    quote: "Sombong itu masalah kalau nggak ada buktinya. Untungnya stok foto di folder lumayan banyak.",
-    attribution: "Enki — Arsip Visual"
+    category: "Discipline",
+    quote: "Kepercayaan diri cuma terlihat bagus kalau eksekusinya ikut rapi.",
+    attribution: "Berlin — Memo Internal"
   },
   {
-    category: "Strategi",
-    quote: "Rencana besar nggak butuh rapat panjang. Butuh baju ganti yang cepat sama sedikit rasa nggak tahu malu.",
-    attribution: "The Professor — Catatan Kecil"
+    category: "Execution",
+    quote: "Satu orang bisa bergerak cepat, selama tidak sibuk berdebat dengan dirinya sendiri.",
+    attribution: "Nairobi — Protokol Lantai 02"
   },
   {
-    category: "Jujur Aja",
-    quote: "Bukan cari validasi sih. Tapi kalau mau bilang ini keren, ya nggak bakal ditolak juga.",
-    attribution: "Enki — Komentar Bebas"
+    category: "Perspective",
+    quote: "Aku tidak butuh pujian berlebihan. Cukup perhatikan detailnya.",
+    attribution: "Enki — Dossier"
   },
   {
-    category: "Rapat Internal",
-    quote: "Kalau kelihatan lagi ngomong sendiri, tolong jangan diganggu — divisi lagi evaluasi.",
-    attribution: "Enki — Ruang Komando"
+    category: "Field Note",
+    quote: "Kalau semua sistem berjalan tanpa drama, berarti bagian yang membosankan sudah dikerjakan dengan benar.",
+    attribution: "Río — Server Log"
   },
   {
-    category: "Penutup",
+    category: "Tagline",
     quote: "One face. Many cringe. Zero regret.",
     attribution: "El Plan Enki"
   }

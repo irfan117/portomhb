@@ -28,7 +28,7 @@ export function Scene06TheManifesto({ setCursorState }) {
           as="h2"
           className="text-3xl sm:text-5xl lg:text-6xl epe-font-display uppercase tracking-tight text-white mb-8 sm:mb-10"
         >
-          CATATAN KECIL TANPA BANYAK DRAMA
+          OPERATIONAL NOTES
         </SplitHeading>
 
         {/* Monumental Hero Quote Box */}

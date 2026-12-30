@@ -107,11 +107,11 @@ export function Scene07TheFinalFrame({ setCursorState, onReopen, onReturnToPortf
             as="h2"
             className="text-4xl sm:text-6xl lg:text-8xl epe-font-display font-black tracking-tight text-white uppercase leading-[0.88]"
           >
-            CASE CLOSED. EGO STILL FINE.
+            CASE CLOSED. FILE ARCHIVED.
           </SplitHeading>
 
           <p className="text-base sm:text-xl lg:text-2xl epe-font-editorial italic text-zinc-200 max-w-2xl leading-relaxed border-l-2 border-[#A71920] pl-4">
-            “Identitasnya sudah ketebak sejak menit pertama. Nggak ada anggota yang resign — susah juga resign kalau semuanya ternyata aku.”
+            “Identitas sudah terungkap. Berkas tetap dibuka. Sembilan nama, satu orang — tidak ada yang perlu mengundurkan diri.”
           </p>
 
           {/* Metadata Strip */}

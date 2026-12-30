@@ -63,10 +63,10 @@ export function Scene05BThePerimeter({ setCursorState }) {
               as="h2"
               className="text-3xl sm:text-5xl lg:text-6xl epe-font-display uppercase tracking-tight text-white"
             >
-              SELURUH KOTA IKUT KEBAGIAN.
+              THE URBAN PERIMETER.
             </SplitHeading>
             <p className="text-xs sm:text-sm font-mono text-[#89847D] mt-2 max-w-2xl leading-relaxed">
-              Sekalian bikin topografi kota di sekitar bank biar nggak kelihatan ngambang di tengah ruang kosong.
+              Peta topografi 3D di sekeliling gedung bank — dari grid jalan utama hingga kontur luar kota.
             </p>
           </div>
 
@@ -133,9 +133,9 @@ export function Scene05BThePerimeter({ setCursorState }) {
               {/* Narcissistic Escape Doctrine Copy */}
               <div className="space-y-3 font-mono text-xs text-[#89847D] border-l-2 border-[#A71920] pl-3.5 my-4">
                 <p className="text-neutral-300 italic epe-font-editorial text-sm">
-                  “Kalau masuk doang gampang. Yang susah itu pulang dengan tenang tanpa kena macet di bulevar.”
+                  “Cara masuk itu bagian pertama. Yang menentukan justru seberapa rapi jalur keluarnya dibaca dari awal.”
                 </p>
-                <span className="text-[10px] text-[#ff3b45] font-bold block">— THE PROFESSOR (ENKI)</span>
+                <span className="text-[10px] text-[#ff3b45] font-bold block">— THE PROFESSOR</span>
               </div>
 
               {/* Live Tactical Metrics */}
