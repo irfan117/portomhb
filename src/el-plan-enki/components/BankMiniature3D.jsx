@@ -1015,21 +1015,14 @@ export function BankMiniature3D({ setCursorState, selectedLevelId, onSelectLevel
   return (
     <div
       ref={containerRef}
-      className={`relative w-full rounded-2xl overflow-hidden border-2 border-[#A71920]/60 shadow-[0_30px_90px_rgba(0,0,0,0.95)] mb-12 transition-all ${
+      className={`relative w-full rounded-2xl overflow-hidden border-2 border-[#A71920]/60 shadow-[0_30px_90px_rgba(0,0,0,0.95)] mb-10 sm:mb-12 transition-all flex flex-col bg-[#060608] ${
         isFullscreen
           ? "fixed inset-0 z-50 rounded-none border-none mb-0 h-screen"
-          : "h-[580px] sm:h-[680px] lg:h-[740px]"
+          : "sm:block sm:h-[680px] lg:h-[740px]"
       }`}
     >
-      {/* 3D WebGL Canvas Mount Container (Kursor default agar tidak menghalangi model gedung) */}
-      <div
-        ref={canvasHolderRef}
-        onMouseEnter={() => setCursorState?.("default")}
-        className="w-full h-full cursor-grab active:cursor-grabbing bg-[#060608]"
-      />
-
-      {/* Top Left Header & Figure Legend Glass Panel (Identical to bank.html) */}
-      <div className="absolute top-4 left-4 z-20 bg-[#0e0f14]/85 backdrop-blur-md rounded-2xl p-4 text-white max-w-xs sm:max-w-sm shadow-2xl border border-white/15 pointer-events-auto">
+      {/* Top Left Header & Figure Legend (Stacked on mobile, floating overlay on sm+) */}
+      <div className="sm:absolute sm:top-4 sm:left-4 z-20 bg-[#0e0f14]/95 sm:bg-[#0e0f14]/85 backdrop-blur-md sm:rounded-2xl p-3.5 sm:p-4 text-white sm:max-w-sm shadow-2xl border-b sm:border border-white/15 pointer-events-auto order-1">
         <div className="flex items-center gap-2 mb-1">
           <span className="w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse" />
           <span className="text-[11px] font-semibold tracking-widest uppercase text-neutral-400">
@@ -1062,27 +1055,36 @@ export function BankMiniature3D({ setCursorState, selectedLevelId, onSelectLevel
 
       {/* Top Center Room Banner (Active when inside room) */}
       {activeRoom && (
-        <div className="absolute top-4 left-1/2 -translate-x-1/2 z-20 bg-[#0e0f14]/90 backdrop-blur-md rounded-2xl px-5 py-3 text-white shadow-2xl border border-amber-400/50 flex items-center gap-4 max-w-lg pointer-events-auto animate-fade-in">
-          <div>
-            <span className="text-[10px] uppercase tracking-widest text-amber-400 font-bold block flex items-center gap-1.5">
-              <Radio className="w-3 h-3 animate-pulse text-amber-400" />
+        <div className="sm:absolute sm:top-4 sm:left-1/2 sm:-translate-x-1/2 z-20 bg-[#0e0f14]/95 sm:bg-[#0e0f14]/90 backdrop-blur-md sm:rounded-2xl px-4 sm:px-5 py-2.5 sm:py-3 text-white shadow-2xl border-b sm:border border-amber-400/50 flex items-center justify-between gap-3 sm:gap-4 sm:max-w-lg pointer-events-auto animate-fade-in order-2">
+          <div className="min-w-0">
+            <span className="text-[10px] uppercase tracking-widest text-amber-400 font-bold flex items-center gap-1.5">
+              <Radio className="w-3 h-3 animate-pulse text-amber-400 shrink-0" />
               KAMERA INTERIOR AKTIF // {activeRoom.icon}
             </span>
-            <h3 className="text-sm sm:text-base font-bold text-white mt-0.5">{activeRoom.title}</h3>
-            <p className="text-[11px] text-neutral-300 leading-relaxed mt-0.5">{activeRoom.desc}</p>
+            <h3 className="text-xs sm:text-base font-bold text-white mt-0.5 truncate">{activeRoom.title}</h3>
+            <p className="text-[11px] text-neutral-300 leading-relaxed mt-0.5 hidden sm:block">{activeRoom.desc}</p>
           </div>
           <button
             onClick={exitRoomView}
             type="button"
-            className="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-3.5 py-2 rounded-xl transition cursor-pointer shrink-0 shadow-lg"
+            className="bg-amber-500 hover:bg-amber-400 text-black font-bold text-[11px] sm:text-xs px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl transition cursor-pointer shrink-0 shadow-lg"
           >
-            Keluar Ruangan
+            Keluar
           </button>
         </div>
       )}
 
-      {/* Bottom Right Control Panel (Identical features to bank.html) */}
-      <div className="absolute bottom-4 left-4 right-4 sm:left-auto sm:right-4 sm:w-84 z-20 bg-[#0e0f14]/88 backdrop-blur-md rounded-2xl p-4 text-white shadow-2xl border border-white/15 pointer-events-auto">
+      {/* 3D WebGL Canvas Mount Container (Unobstructed on mobile) */}
+      <div
+        ref={canvasHolderRef}
+        onMouseEnter={() => setCursorState?.("default")}
+        className={`w-full cursor-grab active:cursor-grabbing bg-[#060608] order-3 ${
+          isFullscreen ? "flex-1 sm:h-full" : "h-[320px] sm:h-full"
+        }`}
+      />
+
+      {/* Bottom Right Control Panel (Stacked on mobile, floating overlay on sm+) */}
+      <div className="sm:absolute sm:bottom-4 sm:right-4 sm:w-84 z-20 bg-[#0e0f14]/95 sm:bg-[#0e0f14]/88 backdrop-blur-md sm:rounded-2xl p-3.5 sm:p-4 text-white shadow-2xl border-t sm:border border-white/15 pointer-events-auto order-4">
         {/* X-Ray Mode Switch */}
         <div className="flex items-center justify-between mb-3 pb-2.5 border-b border-white/10">
           <div>

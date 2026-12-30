@@ -56,16 +56,16 @@ export function Scene07TheFinalFrame({ setCursorState, onReopen, onReturnToPortf
 
   const metadata = [
     { label: "SUBJECT", val: "ENKI" },
-    { label: "ORGANIZATION", val: "EL PLAN ENKI" },
+    { label: "PROJECT", val: "EL PLAN ENKI" },
     { label: "PERSONNEL", val: "01" },
-    { label: "CASE STATUS", val: "PERMANENTLY UNRESOLVED" },
+    { label: "STATUS", val: "STILL OPEN" },
   ];
 
   return (
     <section
       id="the-final-frame"
       ref={finaleRef}
-      className="relative min-h-screen w-full py-24 px-6 sm:px-12 bg-[#080808] text-[#E9DFC9] flex flex-col justify-between overflow-hidden"
+      className="relative min-h-screen w-full py-16 sm:py-24 px-4 sm:px-10 lg:px-12 bg-[#080808] text-[#E9DFC9] flex flex-col justify-between overflow-x-clip"
     >
       {/* Background Vignette & Subtle Red Radial */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-[#A71920]/15 via-transparent to-[#050505] pointer-events-none" />
@@ -105,13 +105,13 @@ export function Scene07TheFinalFrame({ setCursorState, onReopen, onReturnToPortf
         <div className="lg:col-span-7 flex flex-col items-start text-left space-y-6">
           <SplitHeading
             as="h2"
-            className="text-5xl sm:text-7xl lg:text-8xl epe-font-display font-black tracking-tight text-white uppercase leading-[0.88]"
+            className="text-4xl sm:text-6xl lg:text-8xl epe-font-display font-black tracking-tight text-white uppercase leading-[0.88]"
           >
-            CASE CLOSED. EGO REMAINS OPEN.
+            CASE CLOSED. EGO STILL FINE.
           </SplitHeading>
 
-          <p className="text-lg sm:text-2xl epe-font-editorial italic text-zinc-200 max-w-2xl leading-relaxed border-l-2 border-[#A71920] pl-4">
-            “Identitas telah terungkap. Organisasi tetap berjalan. Tidak ada anggota yang mengundurkan diri. Sulit mengundurkan diri ketika seluruh anggota adalah aku.”
+          <p className="text-base sm:text-xl lg:text-2xl epe-font-editorial italic text-zinc-200 max-w-2xl leading-relaxed border-l-2 border-[#A71920] pl-4">
+            “Identitasnya sudah ketebak sejak menit pertama. Nggak ada anggota yang resign — susah juga resign kalau semuanya ternyata aku.”
           </p>
 
           {/* Metadata Strip */}
@@ -125,7 +125,7 @@ export function Scene07TheFinalFrame({ setCursorState, onReopen, onReturnToPortf
           </div>
 
           {/* Final CTAs */}
-          <div className="pt-2 flex flex-wrap items-center gap-4">
+          <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 w-full sm:w-auto">
             <button
               onClick={() => {
                 if (window.__elPlanEnkiPlayClick) window.__elPlanEnkiPlayClick();
@@ -135,10 +135,10 @@ export function Scene07TheFinalFrame({ setCursorState, onReopen, onReturnToPortf
               onMouseEnter={() => setCursorState?.("enter")}
               onMouseLeave={() => setCursorState?.("default")}
               type="button"
-              className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded bg-[#A71920] hover:bg-[#d91c24] text-white font-mono font-bold text-xs sm:text-sm tracking-wider uppercase transition-all duration-200 cursor-pointer shadow-[0_4px_25px_rgba(167,25,32,0.5)] active:scale-95"
+              className="inline-flex items-center justify-center gap-2.5 px-5 sm:px-6 py-3 sm:py-3.5 rounded bg-[#A71920] hover:bg-[#d91c24] text-white font-mono font-bold text-xs sm:text-sm tracking-wider uppercase transition-all duration-200 cursor-pointer shadow-[0_4px_25px_rgba(167,25,32,0.5)] active:scale-95"
             >
               <RotateCcw className="w-4 h-4" />
-              <span>RE-EXAMINE THE DOSSIER</span>
+              <span>ULANG DARI ATAS</span>
             </button>
 
             <button

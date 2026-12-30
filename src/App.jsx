@@ -3,6 +3,7 @@ import { Navbar } from "./components/layout/Navbar";
 import { Footer } from "./components/layout/Footer";
 import { HeroSection } from "./components/sections/HeroSection";
 import { QuoteSection } from "./components/sections/QuoteSection";
+import { VenturesSection } from "./components/sections/VenturesSection";
 import { ProjectsSection } from "./components/sections/ProjectsSection";
 import { JourneySection } from "./components/sections/JourneySection";
 import { SkillsSection } from "./components/sections/SkillsSection";
@@ -144,9 +145,10 @@ export function App() {
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100 selection:bg-zinc-800 selection:text-zinc-100 flex flex-col justify-between">
       <Navbar />
-      <main className="flex-1">
+      <main className="flex-1 overflow-x-clip">
         <HeroSection />
         <QuoteSection />
+        <VenturesSection />
         <ProjectsSection onSelectProject={handleSelectProject} />
         <JourneySection onSelectStory={handleSelectStory} />
         <SkillsSection />

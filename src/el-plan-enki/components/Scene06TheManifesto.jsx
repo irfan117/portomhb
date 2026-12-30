@@ -12,7 +12,7 @@ export function Scene06TheManifesto({ setCursorState }) {
   return (
     <section
       id="the-manifesto"
-      className="relative min-h-screen w-full py-24 px-6 sm:px-12 bg-[#0C0C0C] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-hidden"
+      className="relative min-h-screen w-full py-16 sm:py-24 px-4 sm:px-10 lg:px-12 bg-[#0C0C0C] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-x-clip"
     >
       {/* Background Accent */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#A71920]/8 rounded-full blur-[150px] pointer-events-none" />
@@ -26,18 +26,18 @@ export function Scene06TheManifesto({ setCursorState }) {
 
         <SplitHeading
           as="h2"
-          className="text-4xl sm:text-6xl epe-font-display uppercase tracking-tight text-white mb-10"
+          className="text-3xl sm:text-5xl lg:text-6xl epe-font-display uppercase tracking-tight text-white mb-8 sm:mb-10"
         >
-          DOCTRINE OF UNASHAMED EXCELLENCE
+          CATATAN KECIL TANPA BANYAK DRAMA
         </SplitHeading>
 
         {/* Monumental Hero Quote Box */}
-        <div className="relative bg-[#141414] border-2 border-[#A71920]/60 rounded-xl p-8 sm:p-14 shadow-2xl mb-14 overflow-hidden">
-          <div className="flex items-center justify-between text-xs font-mono text-[#89847D] border-b border-zinc-800 pb-4 mb-8">
-            <span className="text-[#A71920] font-bold uppercase tracking-widest">
-              MANIFESTO ENTRY #{String(activeQuoteIndex + 1).padStart(2, "0")} // {heroQuote.category}
+        <div className="relative bg-[#141414] border-2 border-[#A71920]/60 rounded-xl p-5 sm:p-10 lg:p-14 shadow-2xl mb-10 sm:mb-14 overflow-hidden">
+          <div className="flex items-center justify-between gap-2 text-[10px] sm:text-xs font-mono text-[#89847D] border-b border-zinc-800 pb-3 sm:pb-4 mb-6 sm:mb-8">
+            <span className="text-[#A71920] font-bold uppercase tracking-widest truncate">
+              ENTRY #{String(activeQuoteIndex + 1).padStart(2, "0")} // {heroQuote.category}
             </span>
-            <Quote className="w-6 h-6 text-[#A71920]/50" />
+            <Quote className="w-5 h-5 sm:w-6 sm:h-6 text-[#A71920]/50 shrink-0" />
           </div>
 
           {/* Huge Main Quote */}
@@ -48,13 +48,13 @@ export function Scene06TheManifesto({ setCursorState }) {
             transition={{ duration: 0.4 }}
             className="space-y-4"
           >
-            <blockquote className="text-3xl sm:text-5xl lg:text-6xl epe-font-editorial font-bold italic text-white tracking-tight leading-[1.15]">
+            <blockquote className="text-2xl sm:text-4xl lg:text-5xl epe-font-editorial font-bold italic text-white tracking-tight leading-[1.2]">
               “{heroQuote.quote}”
             </blockquote>
 
-            <div className="pt-6 flex items-center justify-between text-xs sm:text-sm font-mono text-[#ff3b45] font-bold">
+            <div className="pt-4 sm:pt-6 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-sm font-mono text-[#ff3b45] font-bold">
               <span>— {heroQuote.attribution}</span>
-              <span className="text-zinc-600 font-normal">EL PLAN ENKI ARCHIVES</span>
+              <span className="text-zinc-600 font-normal">EL PLAN ENKI</span>
             </div>
           </motion.div>
         </div>

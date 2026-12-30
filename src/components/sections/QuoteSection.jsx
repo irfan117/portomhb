@@ -3,7 +3,7 @@ import React from "react";
 export function QuoteSection() {
   return (
     <section 
-      className="relative py-32 sm:py-44 bg-fixed bg-center bg-cover bg-no-repeat flex items-center justify-center border-y border-zinc-800"
+      className="relative py-20 sm:py-36 md:py-44 bg-scroll md:bg-fixed bg-center bg-cover bg-no-repeat flex items-center justify-center border-y border-zinc-800 overflow-x-clip"
       style={{
         backgroundImage: `url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=2400&q=85')`
       }}

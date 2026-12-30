@@ -46,7 +46,7 @@ export function Scene05BThePerimeter({ setCursorState }) {
   return (
     <section
       id="the-perimeter"
-      className="relative min-h-screen w-full py-20 px-4 sm:px-8 lg:px-12 bg-[#080b12] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-hidden"
+      className="relative min-h-screen w-full py-16 sm:py-20 px-4 sm:px-8 lg:px-12 bg-[#080b12] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-x-clip"
     >
       {/* Blueprint Grid Texture Background */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#131b2e_1px,transparent_1px),linear-gradient(to_bottom,#131b2e_1px,transparent_1px)] bg-[size:40px_40px] opacity-20 pointer-events-none" />
@@ -63,10 +63,10 @@ export function Scene05BThePerimeter({ setCursorState }) {
               as="h2"
               className="text-3xl sm:text-5xl lg:text-6xl epe-font-display uppercase tracking-tight text-white"
             >
-              THE WHOLE CITY IS OUR STAGE.
+              SELURUH KOTA IKUT KEBAGIAN.
             </SplitHeading>
             <p className="text-xs sm:text-sm font-mono text-[#89847D] mt-2 max-w-2xl leading-relaxed">
-              Polisi mengira mereka mengepung sebuah bank. Padahal seluruh lanskap kota, bulevar jalan raya, dan elevasi perbukitan topografi adalah papan catur yang sudah dikendalikan oleh satu orang.
+              Sekalian bikin topografi kota di sekitar bank biar nggak kelihatan ngambang di tengah ruang kosong.
             </p>
           </div>
 
@@ -79,7 +79,7 @@ export function Scene05BThePerimeter({ setCursorState }) {
         {/* Half-Screen / Split-Section Masterpiece */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Left Column (58%): Interactive 3D City & Topography Model */}
-          <div className="lg:col-span-7 flex flex-col">
+          <div className="lg:col-span-7 flex flex-col min-w-0">
             <div className="relative flex-1 rounded-2xl overflow-hidden border-2 border-cyan-500/30 shadow-[0_20px_70px_rgba(0,0,0,0.8)] bg-[#090d16]">
               <Suspense
                 fallback={
@@ -102,7 +102,7 @@ export function Scene05BThePerimeter({ setCursorState }) {
           </div>
 
           {/* Right Column (42%): Tactical Perimeter Dossier & Escape Routes */}
-          <div className="lg:col-span-5 flex flex-col justify-between space-y-4 bg-[#0d121c]/90 border-2 border-zinc-800 rounded-2xl p-6 sm:p-7 shadow-2xl backdrop-blur-md">
+          <div className="lg:col-span-5 flex flex-col justify-between space-y-4 bg-[#0d121c]/90 border-2 border-zinc-800 rounded-2xl p-4 sm:p-7 shadow-2xl backdrop-blur-md min-w-0">
             <div>
               {/* Tactical Status Tag */}
               <div className="flex items-center justify-between text-xs font-mono pb-3 border-b border-white/10 mb-5">
@@ -133,7 +133,7 @@ export function Scene05BThePerimeter({ setCursorState }) {
               {/* Narcissistic Escape Doctrine Copy */}
               <div className="space-y-3 font-mono text-xs text-[#89847D] border-l-2 border-[#A71920] pl-3.5 my-4">
                 <p className="text-neutral-300 italic epe-font-editorial text-sm">
-                  “Setiap perampok amatir merencanakan cara masuk. Aku merancang seluruh tata kota Madrid agar polisi sendiri yang mengawal kepulanganku.”
+                  “Kalau masuk doang gampang. Yang susah itu pulang dengan tenang tanpa kena macet di bulevar.”
                 </p>
                 <span className="text-[10px] text-[#ff3b45] font-bold block">— THE PROFESSOR (ENKI)</span>
               </div>

@@ -36,7 +36,7 @@ export function Scene04TheInvestigation({ setCursorState, onSelectOperative }) {
   };
 
   return (
-    <section id="the-investigation" className="relative min-h-screen w-full py-24 px-5 sm:px-10 bg-[#E9DFC9] text-[#1B1B1B] overflow-hidden border-b-4 border-[#A71920]">
+    <section id="the-investigation" className="relative min-h-screen w-full py-16 sm:py-24 px-4 sm:px-10 bg-[#E9DFC9] text-[#1B1B1B] overflow-x-clip border-b-4 border-[#A71920]">
       <div className="absolute inset-0 bg-[radial-gradient(#c9b99a_1px,transparent_1px)] [background-size:13px_13px] opacity-50 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto relative z-10">
@@ -46,7 +46,7 @@ export function Scene04TheInvestigation({ setCursorState, onSelectOperative }) {
               <Search className="w-3.5 h-3.5" />
               <span>POLICE EVIDENCE ROOM // WALL 09-A</span>
             </div>
-            <h2 className="text-4xl sm:text-6xl lg:text-7xl font-display font-black tracking-tight text-[#101010] uppercase">
+            <h2 className="text-3xl sm:text-5xl lg:text-7xl font-display font-black tracking-tight text-[#101010] uppercase">
               {investigationEvidence.headline}
             </h2>
           </div>
@@ -72,7 +72,7 @@ export function Scene04TheInvestigation({ setCursorState, onSelectOperative }) {
           <div className="absolute bottom-1 left-1 w-2 h-2 rounded-full bg-[#d5c4a0] shadow-[0_1px_2px_#302216]" />
           <div className="absolute bottom-1 right-1 w-2 h-2 rounded-full bg-[#d5c4a0] shadow-[0_1px_2px_#302216]" />
 
-          <svg viewBox="0 0 1000 760" preserveAspectRatio="none" aria-hidden="true" className="epe-suspect-strings absolute inset-0 w-full h-full pointer-events-none z-0">
+          <svg viewBox="0 0 1000 760" preserveAspectRatio="none" aria-hidden="true" className="epe-suspect-strings hidden lg:block absolute inset-0 w-full h-full pointer-events-none z-0">
             {paths.map((path, index) => (
               <motion.path
                 key={index}
@@ -88,7 +88,7 @@ export function Scene04TheInvestigation({ setCursorState, onSelectOperative }) {
             ))}
           </svg>
 
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[minmax(0,2.2fr)_minmax(250px,.9fr)] gap-8 items-center min-h-[680px]">
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[minmax(0,2.2fr)_minmax(250px,.9fr)] gap-8 items-center lg:min-h-[680px]">
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 sm:gap-x-7 gap-y-6 sm:gap-y-8">
               {crewPersonnel.map((person, index) => (
                 <motion.button
@@ -149,7 +149,7 @@ export function Scene04TheInvestigation({ setCursorState, onSelectOperative }) {
 
         <div className="mt-5 flex items-center gap-2 font-mono text-[10px] uppercase tracking-widest text-[#6a5d47]">
           <AlertOctagon className="w-3.5 h-3.5 text-[#A71920] shrink-0" />
-          <span>Evidence linked by hand. The conclusion was harder to ignore than the suspect.</span>
+          <span>Kesimpulannya cukup jelas: cuma ganti baju, bukan ganti orang.</span>
         </div>
       </div>
     </section>

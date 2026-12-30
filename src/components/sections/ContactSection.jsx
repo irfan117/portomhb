@@ -5,9 +5,9 @@ import { GithubIcon, LinkedinIcon } from "../common/SocialIcons";
 
 export function ContactSection() {
   return (
-    <section id="contact" className="py-20 bg-zinc-950">
+    <section id="contact" className="py-16 sm:py-20 bg-zinc-950 overflow-x-clip">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
-        <div className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-8 sm:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+        <div className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 sm:p-10 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 sm:gap-8">
           
           <div className="max-w-xl space-y-3">
             <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-300">

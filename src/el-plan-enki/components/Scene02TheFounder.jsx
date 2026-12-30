@@ -6,17 +6,17 @@ import { organizationProfile } from "../data/elPlanEnkiData";
 
 export function Scene02TheFounder({ setCursorState, onExploreCrew }) {
   const telemetry = [
-    { label: "CHAIRMAN", value: "ENKI", icon: UserCheck },
-    { label: "OPPOSITION", value: "NON-EXISTENT", icon: ShieldCheck },
-    { label: "REPLACEMENT RISK", value: "0.00%", icon: Eye },
-    { label: "PERSONNEL COUNT", value: "01 (SOLO ARCHITECT)", icon: Flame },
-    { label: "OFFICIAL POSITION", value: "ALL DEPARTMENTS", icon: Cpu },
+    { label: "KETUA", value: "ENKI", icon: UserCheck },
+    { label: "OPOSISI", value: "NGGAK ADA", icon: ShieldCheck },
+    { label: "RISIKO DIGANTI", value: "0.00%", icon: Eye },
+    { label: "JUMLAH ORANG", value: "01 (SOLO)", icon: Flame },
+    { label: "JABATAN", value: "SEMUA DIVISI", icon: Cpu },
   ];
 
   return (
     <section
       id="the-founder"
-      className="relative min-h-screen w-full py-24 px-6 sm:px-12 bg-[#0C0C0C] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-hidden"
+      className="relative min-h-screen w-full py-16 sm:py-24 px-4 sm:px-10 lg:px-12 bg-[#0C0C0C] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-x-clip"
     >
       {/* Background Ambient Glow */}
       <div className="absolute top-1/3 right-10 w-[500px] h-[500px] bg-[#A71920]/10 rounded-full blur-[120px] pointer-events-none" />
@@ -49,14 +49,14 @@ export function Scene02TheFounder({ setCursorState, onExploreCrew }) {
                 <RedStamp text="THE FOUNDER" rotation={-7} variant="danger" />
               </div>
 
-              <div className="absolute bottom-4 right-4">
-              <RedStamp text="UNANIMOUS VOTE: 1 - 0" rotation={4} variant="verified" />
+              <div className="absolute bottom-3 right-3 sm:bottom-4 sm:right-4">
+                <RedStamp text="VOTING: 1 - 0" rotation={4} variant="verified" className="text-[10px] sm:text-xs" />
               </div>
             </div>
 
             {/* Sub-caption under portrait */}
-            <div className="mt-3 text-[11px] font-mono text-[#89847D] tracking-wider text-center">
-              FIG 02.1 // RAPAT PLENO TAHUNAN ORGANISASI. DIHADIRI SECARA LENGKAP OLEH 1 ORANG.
+            <div className="mt-3 text-[10px] sm:text-[11px] font-mono text-[#89847D] tracking-wider text-center">
+              FIG 02.1 // RAPAT PLENO TAHUNAN. HADIR: 1/1 ORANG.
             </div>
           </div>
 
@@ -105,8 +105,8 @@ export function Scene02TheFounder({ setCursorState, onExploreCrew }) {
               </div>
 
               <div className="pt-4 text-xs font-mono text-[#89847D] leading-relaxed">
-                <span className="text-[#ff3b45] font-bold">CATATAN KOMANDO: </span>
-                Seluruh keputusan perampokan, perencanaan rute, arsitektur teknis, hingga pengalihan perhatian polisi disetujui di meja putih ini—tanpa perdebatan, karena seluruh peserta rapat adalah orang yang sama.
+                <span className="text-[#ff3b45] font-bold">CATATAN RAPAT: </span>
+                Semua keputusan disetujui di meja ini tanpa voting ulang. Soalnya kalau debat, paling juga debat sama pikiran sendiri.
               </div>
             </div>
 
@@ -117,9 +117,9 @@ export function Scene02TheFounder({ setCursorState, onExploreCrew }) {
                 onMouseEnter={() => setCursorState?.("inspect")}
                 onMouseLeave={() => setCursorState?.("default")}
                 type="button"
-                className="inline-flex items-center gap-3 px-6 py-3 rounded bg-[#1B1B1B] hover:bg-[#A71920] text-[#E9DFC9] hover:text-white border border-[#A71920]/40 font-mono text-xs font-bold tracking-widest uppercase transition-all duration-200 cursor-pointer shadow-lg active:scale-95"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-5 sm:px-6 py-3 rounded bg-[#1B1B1B] hover:bg-[#A71920] text-[#E9DFC9] hover:text-white border border-[#A71920]/40 font-mono text-xs font-bold tracking-widest uppercase transition-all duration-200 cursor-pointer shadow-lg active:scale-95"
               >
-                <span>INSPEKSI KESEMBILAN IDENTITAS (THE CREW) →</span>
+                <span>LIHAT 9 IDENTITAS (THE CREW) →</span>
               </button>
             </div>
           </div>

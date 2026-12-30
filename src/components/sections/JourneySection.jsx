@@ -16,7 +16,7 @@ export function JourneySection({ onSelectStory }) {
   const pathLength = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
-    <section id="journey" className="py-24 border-b border-zinc-800/80 relative">
+    <section id="journey" className="py-20 sm:py-24 border-b border-zinc-800/80 relative overflow-x-clip">
       {/* Ambient background glow */}
       <div className="absolute top-1/3 right-10 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl pointer-events-none" />
 
@@ -102,11 +102,11 @@ function CircuitMilestoneNode({ chapter, isEven, onSelect }) {
       {/* Content Card */}
       <motion.div
         onClick={onSelect}
-        initial={{ opacity: 0, x: isEven ? 35 : -35 }}
+        initial={{ opacity: 0, x: isEven ? 24 : -24 }}
         animate={isInView ? { opacity: 1, x: 0 } : {}}
         transition={{ duration: 0.55, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
         whileHover={{ y: -4 }}
-        className="group w-full md:w-[calc(50%-2.5rem)] ml-14 md:ml-0 p-5 sm:p-6 rounded-2xl bg-zinc-950 border border-zinc-800/80 hover:border-zinc-700 transition-all duration-200 cursor-pointer shadow-lg hover:shadow-cyan-500/10 z-10"
+        className="group w-full md:w-[calc(50%-2.5rem)] ml-11 sm:ml-14 md:ml-0 p-4 sm:p-6 rounded-2xl bg-zinc-950 border border-zinc-800/80 hover:border-zinc-700 transition-all duration-200 cursor-pointer shadow-lg hover:shadow-cyan-500/10 z-10 min-w-0"
       >
         {/* Meta Header */}
         <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-zinc-500 mb-2">

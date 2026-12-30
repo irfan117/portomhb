@@ -95,7 +95,7 @@ export function Scene03TheCrew({ onSelectOperative, setCursorState }) {
   return (
     <section
       id="the-crew"
-      className="relative min-h-screen w-full py-24 px-6 sm:px-12 bg-[#101010] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-hidden"
+      className="relative min-h-screen w-full py-16 sm:py-24 px-4 sm:px-10 lg:px-12 bg-[#101010] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-x-clip"
     >
       {/* Background Ambience */}
       <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-96 h-96 bg-[#A71920]/8 rounded-full blur-[140px] pointer-events-none" />
@@ -110,12 +110,12 @@ export function Scene03TheCrew({ onSelectOperative, setCursorState }) {
             </div>
             <SplitHeading
               as="h2"
-              className="text-5xl sm:text-7xl epe-font-display uppercase tracking-tight text-white"
+              className="text-4xl sm:text-6xl lg:text-7xl epe-font-display uppercase tracking-tight text-white"
             >
-              NINE IDENTITIES. ONE FACE.
+              NINE ROLES. ONE FACE.
             </SplitHeading>
             <p className="text-xs sm:text-sm font-mono text-[#89847D] mt-2 max-w-2xl">
-              Setiap personel dipotret dengan atribut, kostum, dan lokasi operasi yang spesifik. Klik berkas personel untuk membuka dossier layar penuh & pemindai biometrik.
+              Sembilan gaya, satu wajah. Klik kartu mana pun untuk membuka berkas lengkapnya.
             </p>
           </div>
 
@@ -162,7 +162,7 @@ export function Scene03TheCrew({ onSelectOperative, setCursorState }) {
                 className={`epe-crew-card ${horizontalMode ? "" : "md:col-span-6 lg:col-span-4"} group relative bg-[#151515] border border-zinc-800 hover:border-[#A71920] rounded-lg overflow-hidden flex flex-col justify-between transition-all duration-300 cursor-pointer shadow-xl hover:shadow-[0_18px_50px_rgba(167,25,32,0.25)]`}
               >
                 {/* Image Section */}
-                <div className="relative w-full h-[380px] sm:h-[430px] bg-[#0A0A0A] overflow-hidden">
+                <div className="relative w-full h-[300px] sm:h-[400px] bg-[#0A0A0A] overflow-hidden">
                   <img
                     src={person.photo}
                     alt={person.codename}
@@ -199,25 +199,25 @@ export function Scene03TheCrew({ onSelectOperative, setCursorState }) {
                 </div>
 
                 {/* Card Editorial Metadata Bottom */}
-                <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
+                <div className="p-4 sm:p-6 flex-1 flex flex-col justify-between space-y-4">
                   <div>
-                    <div className="flex items-center justify-between text-xs font-mono text-[#A71920] font-bold mb-1">
-                      <span className="tracking-widest uppercase">{person.department}</span>
-                      <RoleIcon className="w-4 h-4 text-[#A71920]" />
+                    <div className="flex items-center justify-between text-[11px] sm:text-xs font-mono text-[#A71920] font-bold mb-1 gap-2">
+                      <span className="tracking-wider uppercase truncate">{person.department}</span>
+                      <RoleIcon className="w-4 h-4 text-[#A71920] shrink-0" />
                     </div>
 
-                    <div className="flex items-baseline justify-between gap-2">
-                      <h3 className="text-4xl epe-font-display uppercase tracking-wider text-white group-hover:text-[#ff3b45] transition-colors">
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <h3 className="text-3xl sm:text-4xl epe-font-display uppercase tracking-wider text-white group-hover:text-[#ff3b45] transition-colors">
                         {person.codename}
                       </h3>
-                      <span className="text-base epe-font-editorial italic text-[#E9DFC9]">
+                      <span className="text-sm sm:text-base epe-font-editorial italic text-[#E9DFC9]">
                         “{person.titleRole}”
                       </span>
                     </div>
 
                     {/* Visual Costume Proof Note */}
                     <div className="mt-2 text-[11px] font-mono text-zinc-400 bg-[#1B1B1B] px-3 py-1.5 rounded border border-zinc-800/90">
-                      <span className="text-[#ff3b45] font-bold">ATRIBUT VISUAL: </span>
+                      <span className="text-[#ff3b45] font-bold">CIRI: </span>
                       <span>{person.visualSignature}</span>
                     </div>
 
@@ -227,12 +227,12 @@ export function Scene03TheCrew({ onSelectOperative, setCursorState }) {
                   </div>
 
                   {/* Bottom Action Footer */}
-                  <div className="pt-3 border-t border-zinc-800/80 flex items-center justify-between text-[11px] font-mono text-zinc-400">
-                    <span className="group-hover:text-white transition-colors inline-flex items-center gap-1 font-bold">
-                      <span>INSPECT FULL DOSSIER & BIOMETRIC SCAN</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 text-[#ff3b45] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  <div className="pt-3 border-t border-zinc-800/80 flex items-center justify-between gap-2 text-[10px] sm:text-[11px] font-mono text-zinc-400">
+                    <span className="group-hover:text-white transition-colors inline-flex items-center gap-1 font-bold truncate">
+                      <span>BUKA BERKAS LENGKAP</span>
+                      <ArrowUpRight className="w-3.5 h-3.5 text-[#ff3b45] shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                     </span>
-                    <span className="text-[#A71920] font-bold">SUBJECT: ENKI</span>
+                    <span className="text-[#A71920] font-bold shrink-0">ENKI</span>
                   </div>
                 </div>
               </article>

@@ -4,7 +4,9 @@ import { skillsData, constellationSkills } from "../../data/skillsData";
 import { SectionHeader } from "../common/SectionHeader";
 
 export function SkillsSection() {
-  const [viewMode, setViewMode] = useState("cluster"); // "cluster" | "grid"
+  const [viewMode, setViewMode] = useState(() =>
+    typeof window !== "undefined" && window.innerWidth < 640 ? "grid" : "cluster"
+  ); // "cluster" | "grid"
   const [selectedSkill, setSelectedSkill] = useState(null);
 
   const containerRef = useRef(null);
@@ -135,7 +137,7 @@ export function SkillsSection() {
   };
 
   return (
-    <section id="skills" className="py-24 border-b border-zinc-800/80 relative">
+    <section id="skills" className="py-20 sm:py-24 border-b border-zinc-800/80 relative overflow-x-clip">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         {/* Header with View Mode Switcher */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">

@@ -14,7 +14,7 @@ export function ProjectsSection({ onSelectProject }) {
     : projectsData.filter((p) => p.category === selectedCategory);
 
   return (
-    <section id="projects" className="py-24 border-b border-zinc-800/80 relative">
+    <section id="projects" className="py-20 sm:py-24 border-b border-zinc-800/80 relative overflow-x-clip">
       {/* Ambient background glow */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl pointer-events-none" />
 

@@ -536,23 +536,16 @@ export function CityTopography3D({ setCursorState, onSectorSelect, compact = fal
   return (
     <div
       ref={containerRef}
-      className={`relative w-full rounded-2xl overflow-hidden border-2 border-[#A71920]/50 shadow-[0_30px_90px_rgba(0,0,0,0.95)] transition-all ${
+      className={`relative w-full rounded-2xl overflow-hidden border-2 border-[#A71920]/50 shadow-[0_30px_90px_rgba(0,0,0,0.95)] transition-all flex flex-col bg-[#090d16] ${
         isFullscreen
           ? "fixed inset-0 z-50 rounded-none border-none mb-0 h-screen"
           : compact
-          ? "h-[420px] sm:h-[480px]"
-          : "h-[540px] sm:h-[640px] lg:h-[700px]"
+          ? "sm:block sm:h-[480px]"
+          : "sm:block sm:h-[640px] lg:h-[700px]"
       }`}
     >
-      {/* 3D WebGL Canvas (Cursor stays default so it doesn't block the view) */}
-      <div
-        ref={canvasHolderRef}
-        onMouseEnter={() => setCursorState?.("default")}
-        className="w-full h-full cursor-grab active:cursor-grabbing bg-[#090d16]"
-      />
-
-      {/* Top Left Header & Legend */}
-      <div className="absolute top-4 left-4 z-20 bg-[#0d121c]/85 backdrop-blur-md rounded-2xl p-3.5 text-white max-w-xs sm:max-w-sm shadow-2xl border border-white/15 pointer-events-auto">
+      {/* Top Left Header & Legend (Stacked on mobile, floating overlay on sm+) */}
+      <div className="sm:absolute sm:top-4 sm:left-4 z-20 bg-[#0d121c]/95 sm:bg-[#0d121c]/85 backdrop-blur-md sm:rounded-2xl p-3.5 text-white sm:max-w-sm shadow-2xl border-b sm:border border-white/15 pointer-events-auto order-1">
         <div className="flex items-center gap-2 mb-1">
           <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
           <span className="text-[10px] font-semibold tracking-widest uppercase text-neutral-400 font-mono">
@@ -579,8 +572,17 @@ export function CityTopography3D({ setCursorState, onSectorSelect, compact = fal
         </div>
       </div>
 
-      {/* Bottom Right Controls */}
-      <div className="absolute bottom-4 left-4 right-4 sm:left-auto sm:right-4 sm:w-80 z-20 bg-[#0d121c]/88 backdrop-blur-md rounded-2xl p-3.5 text-white shadow-2xl border border-white/15 pointer-events-auto">
+      {/* 3D WebGL Canvas (Unobstructed on mobile) */}
+      <div
+        ref={canvasHolderRef}
+        onMouseEnter={() => setCursorState?.("default")}
+        className={`w-full cursor-grab active:cursor-grabbing bg-[#090d16] order-2 ${
+          isFullscreen ? "flex-1 sm:h-full" : "h-[320px] sm:h-full"
+        }`}
+      />
+
+      {/* Bottom Right Controls (Stacked on mobile, floating overlay on sm+) */}
+      <div className="sm:absolute sm:bottom-4 sm:right-4 sm:w-80 z-20 bg-[#0d121c]/95 sm:bg-[#0d121c]/88 backdrop-blur-md sm:rounded-2xl p-3.5 text-white shadow-2xl border-t sm:border border-white/15 pointer-events-auto order-3">
         <span className="text-[10px] font-semibold uppercase tracking-wider text-neutral-400 font-mono block mb-2">
           Sudut Pandang Kawasan:
         </span>

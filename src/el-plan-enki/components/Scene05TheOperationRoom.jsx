@@ -27,7 +27,7 @@ export function Scene05TheOperationRoom({ setCursorState }) {
   const activeCamera = cameras[activeCam];
 
   return (
-    <section id="the-operation-room" className="relative min-h-screen w-full py-24 px-6 sm:px-12 bg-[#090909] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-hidden">
+    <section id="the-operation-room" className="relative min-h-screen w-full py-16 sm:py-24 px-4 sm:px-10 lg:px-12 bg-[#090909] text-[#E9DFC9] border-b border-[#A71920]/40 overflow-x-clip">
       {/* Blueprint Grid Overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#1b1b1b_1px,transparent_1px),linear-gradient(to_bottom,#1b1b1b_1px,transparent_1px)] bg-[size:32px_32px] opacity-25 pointer-events-none" />
 
@@ -41,12 +41,12 @@ export function Scene05TheOperationRoom({ setCursorState }) {
             </div>
             <SplitHeading
               as="h2"
-              className="text-4xl sm:text-6xl epe-font-display uppercase tracking-tight text-white"
+              className="text-3xl sm:text-5xl lg:text-6xl epe-font-display uppercase tracking-tight text-white"
             >
-              EVERYTHING IS UNDER CONTROL. ALLEGEDLY.
+              SEMUA TERKENDALI. KATANYA.
             </SplitHeading>
             <p className="text-xs sm:text-sm font-mono text-[#89847D] mt-2">
-              Replika bank swasta Swiss tampil sebagai satu bangunan utuh. Klik tombol untuk membuka tiap lantai, periksa posisi personel, dan dengarkan transmisi radio.
+              Model 3D bank dan kota lengkap dengan X-Ray, ruang dalam, dan log radio internal.
             </p>
           </div>
 
@@ -57,21 +57,21 @@ export function Scene05TheOperationRoom({ setCursorState }) {
         </div>
 
         {/* Model Perspective Switcher */}
-        <div className="flex flex-wrap items-center gap-2 mb-4 font-mono text-xs">
+        <div className="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-2 mb-4 font-mono text-[11px] sm:text-xs">
           <button
             onClick={() => {
               setModelMode("bank");
               if (window.__elPlanEnkiPlayClick) window.__elPlanEnkiPlayClick();
             }}
             type="button"
-            className={`px-4 py-2 rounded-xl transition-all cursor-pointer border flex items-center gap-2 ${
+            className={`px-3.5 sm:px-4 py-2.5 rounded-xl transition-all cursor-pointer border flex items-center justify-center sm:justify-start gap-2 ${
               modelMode === "bank"
                 ? "bg-[#A71920] text-white border-[#ff3b45] font-bold shadow-[0_0_15px_rgba(167,25,32,0.4)]"
                 : "bg-[#141414] text-zinc-400 border-zinc-800 hover:text-white hover:border-zinc-700"
             }`}
           >
             <span>🏛️</span>
-            <span>SKALA MIKRO: ARSITEKTUR BANK & INTERIOR X-RAY</span>
+            <span>ARSITEKTUR BANK &amp; X-RAY</span>
           </button>
           <button
             onClick={() => {
@@ -79,22 +79,22 @@ export function Scene05TheOperationRoom({ setCursorState }) {
               if (window.__elPlanEnkiPlayClick) window.__elPlanEnkiPlayClick();
             }}
             type="button"
-            className={`px-4 py-2 rounded-xl transition-all cursor-pointer border flex items-center gap-2 ${
+            className={`px-3.5 sm:px-4 py-2.5 rounded-xl transition-all cursor-pointer border flex items-center justify-center sm:justify-start gap-2 ${
               modelMode === "city"
                 ? "bg-cyan-600 text-white border-cyan-400 font-bold shadow-[0_0_15px_rgba(6,182,212,0.4)]"
                 : "bg-[#141414] text-zinc-400 border-zinc-800 hover:text-white hover:border-zinc-700"
             }`}
           >
             <span>🏙️</span>
-            <span>SKALA MAKRO: MASTERPLAN KAWASAN KOTA 3D</span>
+            <span>MASTERPLAN KAWASAN KOTA 3D</span>
           </button>
         </div>
 
         {/* Interactive 3D Model Display (Bank Miniature or City Topography) */}
         <Suspense
           fallback={
-            <div className="h-[460px] w-full bg-[#111111] border-2 border-[#A71920]/40 rounded-xl flex items-center justify-center font-mono text-xs text-[#89847D] mb-12">
-              MEMUAT MODEL 3D TIKAL...
+            <div className="h-[340px] sm:h-[460px] w-full bg-[#111111] border-2 border-[#A71920]/40 rounded-xl flex items-center justify-center font-mono text-xs text-[#89847D] mb-10 sm:mb-12">
+              MEMUAT MODEL 3D...
             </div>
           }
         >
