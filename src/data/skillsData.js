@@ -154,7 +154,7 @@ export const skillsData = [
       { name: "Backend Developer Chatbot BPT Komdigi", context: "Sertifikat Penghargaan BPT Komdigi No. 755/2026 (BSrE BSSN)" },
       { name: "KADA Phase 3 (250 Jam Pelatihan AI & Web)", context: "Korea-ASEAN Digital Academy · ID: KADA-B3-2026-51" },
       { name: "Google Developer Groups — #JuaraVibeCoding", context: "Vibe Coding Study Jam · Verifikasi: JVC2605-YVCS-MMSY" },
-      { name: "S1 Teknik Informatika (S.Kom, IPK 3.62)", context: "Universitas ARS · Predikat Sangat Memuaskan" }
+      { name: "S1 Teknik Informatika (S.Kom, IPK 3.71)", context: "Universitas ARS · Predikat Sangat Memuaskan" }
     ]
   }
 ];

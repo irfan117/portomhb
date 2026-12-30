@@ -8,8 +8,8 @@ export const journeyChapters = [
     title: "Universitas ARS: Titik Awal Memahami Rekayasa Komputasi",
     subtitle: "Masa perkuliahan sarjana Teknik Informatika yang membentuk pola pikir komputasional dan kedisiplinan riset.",
     period: "2020 – 2024",
-    stat: "Lulus IPK 3.62 / 4.00",
-    credential: "Sarjana Komputer (S.Kom) · IPK 3.62",
+    stat: "Lulus IPK 3.71 / 4.00",
+    credential: "Sarjana Komputer (S.Kom) · IPK 3.71",
     location: "Bandung, Jawa Barat",
     heroImage: null,
     lead: "Masa kuliah di S1 Teknik Informatika Universitas ARS menjadi titik tolak saya mempelajari dunia rekayasa perangkat lunak secara lebih terstruktur dan mendalam.",
@@ -28,13 +28,13 @@ export const journeyChapters = [
       },
       {
         type: "paragraph",
-        text: "Melalui pengerjaan tugas proyek, kerja kelompok, dan eksplorasi mandiri di laboratorium kampus, saya mendalami struktur data, normalisasi basis data relasional, pemodelan berorientasi objek, serta jaringan komputer. Proses ini diselesaikan dengan predikat Sangat Memuaskan (IPK 3.62 dari skala 4.00), yang menjadi modal kepercayaan diri untuk melangkah ke lingkungan rekayasa yang lebih menantang."
+        text: "Melalui pengerjaan tugas proyek, kerja kelompok, dan eksplorasi mandiri di laboratorium kampus, saya mendalami struktur data, normalisasi basis data relasional, pemodelan berorientasi objek, serta jaringan komputer. Proses ini diselesaikan dengan predikat Sangat Memuaskan (IPK 3.71 dari skala 4.00), yang menjadi modal kepercayaan diri untuk melangkah ke lingkungan rekayasa yang lebih menantang."
       }
     ],
     learnings: [
       "Pemahaman mendalam tentang algoritma komputasi dan struktur data",
       "Perancangan database relasional MySQL yang terstandarisasi dan ternormalisasi",
-      "Penyelesaian studi sarjana dengan predikat sangat memuaskan (IPK 3.62 / 4.00)"
+      "Penyelesaian studi sarjana dengan predikat sangat memuaskan (IPK 3.71 / 4.00)"
     ],
     gallery: []
   },
@@ -45,22 +45,22 @@ export const journeyChapters = [
     readTime: "4 menit baca",
     badge: "Chapter 02 · 2024 – 2025",
     title: "UKM Fatabiqul Khairat: Belajar Memimpin dan Memahami Manusia",
-    subtitle: "Refleksi kepemimpinan organisasi mahasiswa: bagaimana perubahan sistem berakar pada empati dan komunikasi.",
+    subtitle: "Perjalanan kepemimpinan berjenjang: dari divisi Humas, Wakil Ketua, hingga amanah Ketua Umum.",
     period: "2024 – 2025",
     stat: "Ketua Umum",
     credential: "Amanah Ketua Umum Periode 2024–2025",
     location: "Universitas ARS, Bandung",
     heroImage: "/galeryporto/fastabiqulkhairat/PELANTIKAN_ORMAWA_2025-420.jpg",
     heroCaption: "Momen pemaparan struktur dan program kerja UKM Fastabiqul Khairat pada Pelantikan Organisasi Mahasiswa Universitas ARS Periode 2024–2025.",
-    lead: "Di UKM Fatabiqul Khairat, saya mendapat amanah memimpin organisasi mahasiswa dan menghadapi dinamika nyata dalam menyatukan banyak kepala dengan latar belakang yang beragam.",
+    lead: "Di UKM Fatabiqul Khairat, saya menjalani proses kepemimpinan bertahap yang menempa kemampuan komunikasi dan empati—mulai dari peran anggota divisi Hubungan Masyarakat (Humas), dipercaya menjadi Wakil Ketua, hingga akhirnya diamanahi sebagai Ketua Umum.",
     content: [
       {
         type: "paragraph",
-        text: "Sebagai seorang mahasiswa teknik yang menyukai sistem yang rapi, saya pernah mencoba merombak dan memperbarui sistem organisasi sebagai sebuah eksperimen struktural. Namun, pengalaman tersebut justru memberikan pelajaran paling berharga dalam hidup saya: perubahan tidak pernah cukup hanya didasarkan pada gagasan baru atau bagan alur di atas kertas."
+        text: "Perjalanan saya di organisasi ini berakar dari pengalaman sebagai anggota divisi Hubungan Masyarakat (Humas). Di divisi tersebut, saya belajar membangun komunikasi yang luwes dengan berbagai pihak, menyerap aspirasi mahasiswa, serta memperluas relasi antar-lembaga. Keaktifan dan dedikasi tersebut membawa saya dipercaya mengemban tanggung jawab lebih besar sebagai Wakil Ketua untuk mengawal koordinasi internal, hingga kemudian terpilih memimpin seluruh roda kepengurusan sebagai Ketua Umum."
       },
       {
         type: "quote",
-        text: "Perubahan sistemik selalu berakar pada kepercayaan, empati komunikasi, dan kemampuan mendengarkan orang-orang yang menjalaninya."
+        text: "Kepemimpinan sejati tidak diukur dari bagan struktur formal, melainkan dari kesediaan mendengarkan, membangun kepercayaan, dan merawat kebersamaan di tengah keberagaman karakter."
       },
       {
         type: "subheading",
@@ -68,13 +68,13 @@ export const journeyChapters = [
       },
       {
         type: "paragraph",
-        text: "Pengalaman kepemimpinan ini memberikan pelajaran yang tidak selalu diperoleh dari keberhasilan instan. Ada keputusan yang harus dievaluasi ulang, hubungan interpersonal yang perlu diperbaiki, serta konsekuensi yang harus dipikul bersama. Pengalaman ini membentuk karakter saya dalam dunia kerja profesional—menjadi rekan kerja yang mengedepankan empati, keteladanan melalui kontribusi, dan komunikasi yang terbuka."
+        text: "Dinamika memimpin puluhan anggota dengan latar belakang yang beragam memberikan pelajaran nyata yang tak ternilai. Saya belajar menyelaraskan perbedaan sudut pandang, mengambil keputusan secara matang lewat musyawarah, serta memimpin lewat keteladanan aksi di lapangan. Pengalaman kepemimpinan ini membentuk karakter saya dalam dunia profesional—menjadi rekan kerja yang komunikatif, berempati, dan siap berkolaborasi secara solid dalam tim rekayasa perangkat lunak."
       }
     ],
     learnings: [
-      "Manajemen tim, pendelegasian wewenang, dan resolusi konflik dengan pendekatan persuasif",
-      "Evaluasi keputusan secara berkala dan keterbukaan menerima kritik anggota",
-      "Prinsip memimpin lewat keteladanan kontribusi nyata di lapangan"
+      "Pengalaman bertahap: komunikasi publik (Humas), manajemen internal (Wakil Ketua), dan visi strategis (Ketua Umum)",
+      "Manajemen tim, pendelegasian wewenang, dan resolusi dinamika organisasi secara persuasif",
+      "Prinsip memimpin lewat keteladanan kontribusi nyata dan keterbukaan menerima kritik konstruktif"
     ],
     gallery: [
       {
@@ -278,7 +278,7 @@ export const journeyChapters = [
     credential: "Sertifikat Kompetensi BNSP Web Developer (Reg. TIK.2609.000043.2026)",
     location: "BBPVP Bandung, Jawa Barat",
     heroImage: "/galeryporto/pelatihan bbpvp react dan node js/IMG-20261021-WA0072.jpg",
-    heroCaption: "Suasana pengerjaan proyek dan coding harian di laboratorium komputer BBPVP Bandung.",
+    heroCaption: "Momen foto bersama rekan-rekan peserta pelatihan Full-Stack Web Development di lingkungan BBPVP Bandung.",
     lead: "Setelah menyelesaikan masa sarjana, saya memutuskan untuk terus mempertajam keterampilan teknis melalui pelatihan intensif Pengembangan Web dengan Node.js dan React di Balai Besar Pelatihan Vokasi dan Produktivitas (BBPVP) Bandung.",
     content: [
       {
@@ -307,15 +307,15 @@ export const journeyChapters = [
     gallery: [
       {
         src: "/galeryporto/pelatihan bbpvp react dan node js/IMG-20261021-WA0072.jpg",
-        caption: "Suasana kelas praktik komputer dan sesi mentoring kode di BBPVP Bandung."
+        caption: "Foto bersama rekan-rekan peserta pelatihan Web Development di BBPVP Bandung."
       },
       {
         src: "/galeryporto/pelatihan bbpvp react dan node js/IMG-20261021-WA0069.jpg",
-        caption: "Kolaborasi antarmuka dan diskusi teknis pengerjaan proyek bersama rekan sekelas."
+        caption: "Foto bersama rekan-rekan sekelas peserta pelatihan vokasi BBPVP Bandung."
       },
       {
         src: "/galeryporto/pelatihan bbpvp react dan node js/IMG-20261021-WA0091.jpg",
-        caption: "Dokumentasi evaluasi kode akhir program pelatihan web development."
+        caption: "Momen foto bersama rekan pelatihan setelah menyelesaikan program web development di BBPVP Bandung."
       }
     ],
     certificates: [

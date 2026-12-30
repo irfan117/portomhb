@@ -4,7 +4,7 @@
 
 ## 1. Profil Profesional
 
-M. Irfan adalah lulusan S1 Teknik Informatika Universitas ARS dengan IPK 3,62. Ia memiliki ketertarikan pada pengembangan perangkat lunak, backend engineering, aplikasi berbasis AI, dan perancangan sistem web.
+M. Irfan adalah lulusan S1 Teknik Informatika Universitas ARS dengan IPK 3,71. Ia memiliki ketertarikan pada pengembangan perangkat lunak, backend engineering, aplikasi berbasis AI, dan perancangan sistem web.
 
 Perjalanannya tidak hanya dibentuk oleh pembelajaran akademik, tetapi juga oleh pengalaman berorganisasi, bekerja dalam tim, mengikuti pelatihan intensif, serta membangun proyek teknologi untuk menjawab kebutuhan nyata.
 

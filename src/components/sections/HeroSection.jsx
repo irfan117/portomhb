@@ -52,6 +52,15 @@ export function HeroSection() {
               <CopyPill textToCopy={profileData.email} label="Email" />
 
               <a
+                href={profileData.links.portfolioPdf}
+                download
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-cyan-950/70 hover:bg-cyan-900 border border-cyan-800/80 text-cyan-300 hover:text-white font-mono text-xs transition-colors shadow-sm shadow-cyan-950"
+              >
+                <span>Unduh Portofolio</span>
+                <span className="text-[10px] text-cyan-400 font-bold">PDF</span>
+              </a>
+
+              <a
                 href={profileData.links.resume}
                 download
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 hover:border-zinc-700 text-zinc-300 hover:text-white font-mono text-xs transition-colors"

@@ -48,6 +48,14 @@ export function ContactSection() {
             )}
 
             <a
+              href={profileData.links.portfolioPdf}
+              download
+              className="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-cyan-950/70 hover:bg-cyan-900 border border-cyan-800/80 text-cyan-300 hover:text-white text-xs font-mono transition-colors"
+            >
+              <span>Unduh Portofolio (PDF) ↗</span>
+            </a>
+
+            <a
               href={profileData.links.resume}
               download
               className="inline-flex items-center justify-center px-5 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-zinc-300 hover:text-white text-xs font-mono transition-colors"

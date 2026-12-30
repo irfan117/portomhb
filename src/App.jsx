@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, Suspense, lazy } from "react";
 import { Navbar } from "./components/layout/Navbar";
 import { Footer } from "./components/layout/Footer";
 import { HeroSection } from "./components/sections/HeroSection";
@@ -11,14 +11,46 @@ import { ContactSection } from "./components/sections/ContactSection";
 import { StoryArticlePage } from "./components/sections/StoryArticlePage";
 import { ProjectCaseStudyPage } from "./components/sections/ProjectCaseStudyPage";
 
+// Code-split El Plan Enki so the main portfolio remains featherlight
+const ElPlanEnkiLayout = lazy(() =>
+  import("./el-plan-enki/ElPlanEnkiLayout").then((m) => ({ default: m.ElPlanEnkiLayout }))
+);
+
 export function App() {
   const [activeStoryId, setActiveStoryId] = useState(null);
   const [activeProjectId, setActiveProjectId] = useState(null);
+  const [isElPlanEnki, setIsElPlanEnki] = useState(() => {
+    if (typeof window === "undefined") return false;
+    const path = window.location.pathname.toLowerCase();
+    const hash = window.location.hash.toLowerCase();
+    return (
+      path === "/el-plan-enki" ||
+      path === "/el-plan-enki/" ||
+      hash.startsWith("#/el-plan-enki") ||
+      hash.startsWith("#el-plan-enki")
+    );
+  });
 
-  // Sync with URL Hash for seamless back/forward navigation and shareable links
+  // Sync with URL Hash and Path for seamless back/forward navigation and shareable links
   useEffect(() => {
-    const handleHashChange = () => {
+    const handleRouteSync = () => {
+      const path = window.location.pathname.toLowerCase();
       const hash = window.location.hash;
+
+      // Isolated check for El Plan Enki fan page
+      if (
+        path === "/el-plan-enki" ||
+        path === "/el-plan-enki/" ||
+        hash.startsWith("#/el-plan-enki") ||
+        hash.startsWith("#el-plan-enki")
+      ) {
+        setIsElPlanEnki(true);
+        setActiveStoryId(null);
+        setActiveProjectId(null);
+        return;
+      }
+
+      setIsElPlanEnki(false);
 
       if (hash.startsWith("#/cerita/")) {
         const id = hash.replace("#/cerita/", "");
@@ -35,10 +67,14 @@ export function App() {
       }
     };
 
-    window.addEventListener("hashchange", handleHashChange);
-    handleHashChange();
+    window.addEventListener("hashchange", handleRouteSync);
+    window.addEventListener("popstate", handleRouteSync);
+    handleRouteSync();
 
-    return () => window.removeEventListener("hashchange", handleHashChange);
+    return () => {
+      window.removeEventListener("hashchange", handleRouteSync);
+      window.removeEventListener("popstate", handleRouteSync);
+    };
   }, []);
 
   const handleSelectStory = (id) => {
@@ -63,7 +99,24 @@ export function App() {
     setActiveProjectId(null);
   };
 
-  // 1. If a story is active, show the News/Blog Editorial Article Page
+  // 1. ISOLATED ROUTE: If user is on /el-plan-enki, render El Plan Enki fan page completely isolated
+  if (isElPlanEnki) {
+    return (
+      <Suspense fallback={<div className="min-h-screen bg-[#101010]" />}>
+        <ElPlanEnkiLayout
+          onBackToPortfolio={() => {
+            setIsElPlanEnki(false);
+            if (window.location.pathname.includes("el-plan-enki")) {
+              window.history.pushState(null, "", "/");
+            }
+            window.location.hash = "";
+          }}
+        />
+      </Suspense>
+    );
+  }
+
+  // 2. If a story is active, show the News/Blog Editorial Article Page
   if (activeStoryId) {
     return (
       <StoryArticlePage
@@ -75,7 +128,7 @@ export function App() {
     );
   }
 
-  // 2. If a project is active, show the Full Dedicated Case Study Page
+  // 3. If a project is active, show the Full Dedicated Case Study Page
   if (activeProjectId) {
     return (
       <ProjectCaseStudyPage
@@ -87,7 +140,7 @@ export function App() {
     );
   }
 
-  // 3. Otherwise, show the main portfolio
+  // 4. Otherwise, show the main portfolio (100% untouched)
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100 selection:bg-zinc-800 selection:text-zinc-100 flex flex-col justify-between">
       <Navbar />

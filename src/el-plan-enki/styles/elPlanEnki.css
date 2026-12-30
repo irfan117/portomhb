@@ -1,0 +1,351 @@
+/* =========================================================================
+   EL PLAN ENKI — ISOLATED STYLESHEET
+   Awwwards-Caliber Theatrical Classified Experience
+   Palette: Blood Red (#A71920), Deep Black (#101010), Charcoal (#1B1B1B),
+            Archive Cream (#E9DFC9), Muted Gray (#89847D)
+   ========================================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Space+Mono:wght@400;700&display=swap');
+
+.el-plan-enki-root {
+  --epe-red: #A71920;
+  --epe-red-bright: #d91c24;
+  --epe-red-dark: #620c10;
+  --epe-black: #101010;
+  --epe-pitch: #080808;
+  --epe-charcoal: #1B1B1B;
+  --epe-charcoal-light: #242424;
+  --epe-cream: #E9DFC9;
+  --epe-cream-dark: #d5c8ad;
+  --epe-gray: #89847D;
+  --epe-gray-light: #aaa59e;
+
+  background-color: var(--epe-black);
+  color: #f2ede4;
+  font-family: 'Space Mono', 'IBM Plex Mono', monospace;
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography Classes */
+.epe-font-display {
+  font-family: 'Bebas Neue', 'Oswald', sans-serif;
+  letter-spacing: 0.04em;
+  line-height: 0.9;
+}
+
+.epe-font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.epe-font-mono {
+  font-family: 'Space Mono', 'IBM Plex Mono', monospace;
+}
+
+/* Custom Film Grain Overlay */
+.epe-grain-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 999;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Surveillance Red Laser Scanner */
+@keyframes epeLaserScan {
+  0% {
+    top: -5%;
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  85% {
+    opacity: 0.8;
+  }
+  100% {
+    top: 105%;
+    opacity: 0;
+  }
+}
+
+.epe-laser-line {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, #A71920 20%, #ff3b45 50%, #A71920 80%, transparent 100%);
+  box-shadow: 0 0 16px 2px rgba(217, 28, 36, 0.75);
+  pointer-events: none;
+  z-index: 30;
+  animation: epeLaserScan 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Distressed Red Rubber Stamp */
+.epe-stamp {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  border: 2px dashed #A71920;
+  color: #A71920;
+  font-family: 'Bebas Neue', 'Oswald', sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transform: rotate(-3deg);
+  background-color: rgba(167, 25, 32, 0.06);
+  box-shadow: inset 0 0 10px rgba(167, 25, 32, 0.1);
+  user-select: none;
+}
+
+.epe-stamp-verified {
+  border: 3px double #A71920;
+  color: #A71920;
+  font-weight: 700;
+  transform: rotate(4deg);
+  background-color: rgba(167, 25, 32, 0.1);
+}
+
+/* Halftone / Surveillance Scanline on Photos */
+.epe-scanlines {
+  background: linear-gradient(
+    rgba(18, 18, 18, 0) 50%, 
+    rgba(0, 0, 0, 0.3) 50%
+  );
+  background-size: 100% 4px;
+}
+
+/* Paper / Dossier Folder Cutout */
+.epe-folder-tab {
+  clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%);
+}
+
+.epe-evidence-card {
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.epe-evidence-card:hover {
+  transform: translateY(-4px) rotate(0.5deg);
+  box-shadow: 0 16px 40px -8px rgba(167, 25, 32, 0.25), 0 0 0 1px #A71920;
+}
+
+/* Corkboard Pin Effect */
+.epe-pin {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ff4d52, #A71920 60%, #4a070a);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.5), inset 0 1px 2px rgba(255, 255, 255, 0.4);
+}
+
+/* Custom Scrollbar for Dossier Modal */
+.epe-dossier-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.epe-dossier-scroll::-webkit-scrollbar-track {
+  background: #101010;
+}
+.epe-dossier-scroll::-webkit-scrollbar-thumb {
+  background: #A71920;
+  border-radius: 2px;
+}
+
+/* Crosshair Reticle */
+.epe-crosshair-h {
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  background-color: rgba(167, 25, 32, 0.3);
+  pointer-events: none;
+}
+.epe-crosshair-v {
+  position: absolute;
+  height: 100%;
+  width: 1px;
+  background-color: rgba(167, 25, 32, 0.3);
+  pointer-events: none;
+}
+
+/* Editorial finishing system — intentionally scoped to the dossier route. */
+.el-plan-enki-root {
+  background-image: linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px);
+  background-size: 8.333vw 100%;
+}
+
+.el-plan-enki-root section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+.el-plan-enki-root button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.el-plan-enki-root button:focus-visible,
+.el-plan-enki-root input:focus-visible {
+  outline: 2px solid var(--epe-cream);
+  outline-offset: 4px;
+}
+
+.epe-crew-card {
+  border-radius: 0 !important;
+  box-shadow: 8px 8px 0 rgba(167, 25, 32, .12), 0 24px 70px rgba(0, 0, 0, .35) !important;
+}
+
+.epe-crew-card img {
+  filter: grayscale(1) contrast(1.08);
+  transition: filter .7s ease, transform .9s cubic-bezier(.2,.75,.25,1);
+}
+
+.epe-crew-card:hover img,
+.epe-crew-card:focus-within img {
+  filter: grayscale(.12) contrast(1.05);
+}
+
+.epe-crew-card:focus-visible {
+  outline: 2px solid var(--epe-cream);
+  outline-offset: 4px;
+}
+
+.epe-crew-viewport--pinned {
+  height: min(68vh, 720px);
+  min-height: 560px;
+  overflow: hidden;
+}
+
+.epe-crew-track--horizontal {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  height: 100%;
+  padding: 1.25rem 2rem 1.5rem 0;
+}
+
+.epe-crew-track--horizontal .epe-crew-card {
+  width: clamp(330px, 31vw, 420px);
+  height: 100%;
+  flex: 0 0 auto;
+  margin-left: -54px;
+  transform: rotate(var(--card-tilt, 0deg));
+}
+
+.epe-crew-track--horizontal .epe-crew-card:first-child {
+  margin-left: 0;
+}
+
+.epe-crew-track--horizontal .epe-crew-card:nth-child(3n + 1) {
+  --card-tilt: -1deg;
+}
+
+.epe-crew-track--horizontal .epe-crew-card:nth-child(3n + 2) {
+  --card-tilt: 1deg;
+}
+
+.epe-crew-track--horizontal .epe-crew-card > div:first-child {
+  height: 32vh !important;
+  flex: 0 0 auto;
+}
+
+.epe-crew-track--horizontal .epe-crew-card > div:nth-child(2) {
+  min-height: 0;
+  padding: 1.1rem;
+  gap: .6rem;
+}
+
+.epe-crew-track--horizontal .epe-crew-card h3 {
+  font-size: 2.1rem;
+}
+
+.epe-crew-track--horizontal .epe-crew-card p {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.epe-crew-strings {
+  overflow: visible;
+}
+
+.epe-crew-strings path {
+  filter: drop-shadow(0 1px 1px rgba(83, 8, 11, .3));
+}
+
+.epe-suspect-strings path {
+  filter: drop-shadow(1px 2px 1px rgba(55, 26, 17, .65));
+}
+
+.epe-evidence-card {
+  border-radius: 0 !important;
+}
+
+.el-plan-enki-root [class*="rounded-lg"],
+.el-plan-enki-root [class*="rounded-xl"] {
+  border-radius: 2px;
+}
+
+.epe-laser-line {
+  height: 1px;
+  box-shadow: 0 0 24px 3px rgba(217, 28, 36, .45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .el-plan-enki-root *,
+  .el-plan-enki-root *::before,
+  .el-plan-enki-root *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .el-plan-enki-root {
+    background-size: 25vw 100%;
+  }
+
+  .epe-laser-line {
+    animation-duration: 10s;
+  }
+
+  .epe-suspect-strings {
+    display: none;
+  }
+}
+
+@media (max-width: 1023px), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .epe-suspect-strings {
+    display: none;
+  }
+
+  .epe-crew-viewport--pinned {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .epe-crew-track--horizontal {
+    display: grid;
+    width: auto;
+    height: auto;
+    padding: 0;
+  }
+
+  .epe-crew-track--horizontal .epe-crew-card {
+    width: auto;
+    height: auto;
+    margin-left: 0;
+    transform: none;
+  }
+
+  .epe-crew-track--horizontal .epe-crew-card > div:first-child {
+    height: 380px !important;
+  }
+}

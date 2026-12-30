@@ -55,32 +55,33 @@ export const projectsData = [
   {
     id: "identifikasi-ras",
     title: "Sistem Identifikasi Ras",
-    subtitle: "Klasifikasi Citra Wajah Berbasis Deep Learning CNN",
+    subtitle: "Klasifikasi Citra Wajah Berbasis CNN (Integrasi 3 Mata Kuliah)",
     category: "AI & Backend",
     featured: true,
     accentColor: "#a855f7",
     bentoSpan: "md:col-span-1 lg:col-span-1",
-    badge: "Computer Vision · CNN",
+    badge: "3-in-1 Coursework · Vision, DL & ML",
     period: "2025",
-    organization: "Universitas ARS — Computer Vision Study",
+    organization: "Universitas ARS — Computer Science Project",
     shortDescription:
-      "Penerapan Convolutional Neural Network (CNN) untuk klasifikasi kategori ras berdasarkan citra wajah sebagai studi kasus deep learning.",
+      "Penerapan Convolutional Neural Network (CNN) untuk klasifikasi ras citra wajah—tugas kuliah terpadu yang menuntaskan 3 mata kuliah sekaligus: Computer Vision, Deep Learning, dan Machine Learning.",
     description:
-      "Saya merancang dan melatih model deep learning Convolutional Neural Network (CNN) untuk mendeteksi dan mengidentifikasi kategori ras berdasarkan fitur wajah. Proyek ini mencakup alur lengkap machine learning: pengumpulan dan pra-pemrosesan citra, augmentasi dataset, perancangan layer konvolusi, serta evaluasi akurasi model.",
+      "Proyek ini merupakan karya akademik strategis yang saya rancang secara komprehensif untuk sekaligus menuntaskan tugas besar pada 3 mata kuliah inti komputasi dalam satu implementasi terpadu: Computer Vision (pra-pemrosesan citra wajah, ekstraksi fitur visual, dan augmentasi dataset dengan OpenCV), Deep Learning (rekayasa arsitektur Convolutional Neural Network / CNN berlapis dengan dropout regularization), serta Machine Learning (pelatihan model klasifikasi, tuning hyperparameter, dan evaluasi metrik akurasi). Melalui satu proyek terintegrasi ini, saya melatih model dari hulu ke hilir dengan efisiensi rekayasa tinggi.",
     problemStatement:
-      "Klasifikasi citra wajah memerlukan model yang tahan terhadap variasi pencahayaan, sudut pose wajah, dan noise pada dataset agar terhindar dari overfitting.",
+      "Klasifikasi citra wajah memerlukan model yang tangguh terhadap variasi pencahayaan, perbedaan sudut pose wajah, dan noise dataset tanpa mengalami overfitting, sekaligus membutuhkan integrasi konsep Computer Vision, Deep Learning, dan Machine Learning yang solid.",
     solutionApproach:
-      "Saya menerapkan arsitektur CNN dengan teknik data augmentation, dropout regularization, serta evaluasi metrik precision/recall untuk memastikan generalisasi model yang baik.",
+      "Saya merancang solusi terpadu 3-in-1: memanfaatkan teknik Computer Vision untuk pra-pemrosesan & augmentasi citra wajah manusia menggunakan OpenCV, merekayasa arsitektur Convolutional Neural Network (CNN) pada ranah Deep Learning, serta mengevaluasi performa klasifikasi model menggunakan confusion matrix pada ranah Machine Learning.",
     contribution: [
-      "Saya melakukan pengumpulan, kurasi, dan pra-pemrosesan dataset citra wajah manusia",
-      "Saya merancang arsitektur model Convolutional Neural Network (CNN) dan hyperparameter tuning",
-      "Saya melakukan evaluasi performa model menggunakan data uji dan confusion matrix",
+      "Saya merancang satu arsitektur terpadu yang berhasil memenuhi luaran 3 mata kuliah sekaligus (Computer Vision, Deep Learning, dan Machine Learning)",
+      "Saya menerapkan teknik pra-pemrosesan citra dan data augmentation menggunakan OpenCV untuk mata kuliah Computer Vision",
+      "Saya merancang dan melatih arsitektur Convolutional Neural Network (CNN) dengan dropout regularization pada mata kuliah Deep Learning",
+      "Saya melakukan eksperimen tuning hyperparameter dan evaluasi performa klasifikasi model menggunakan confusion matrix untuk mata kuliah Machine Learning",
       "Saya mempublikasikan kode eksperimen secara terbuka di GitHub dengan dokumentasi lengkap"
     ],
-    techStack: ["Python", "CNN", "Computer Vision", "TensorFlow / Keras", "OpenCV", "Deep Learning"],
+    techStack: ["Python", "CNN", "Computer Vision", "Deep Learning", "Machine Learning", "TensorFlow / Keras", "OpenCV"],
     demoUrl: null,
     githubUrl: "https://github.com/irfan117/identifikasi-ras",
-    highlight: "Model CNN dengan pipeline preprocessing dan evaluasi data uji yang terukur.",
+    highlight: "Satu proyek terpadu yang menuntaskan 3 mata kuliah sekaligus: Computer Vision, Deep Learning (CNN), dan Machine Learning.",
     images: [],
     certificates: []
   },
